@@ -1,0 +1,22 @@
+[package]
+name = "ulauncher-rs"
+version = "0.1.0"
+edition = "2021"
+description = "Rust port of Ulauncher, a Linux application launcher"
+license = "GPL-3.0-only"
+
+[dependencies]
+icu_casemap = { version = "2.4", features = ["compiled_data"] }
+icu_properties = { version = "2.4", features = ["compiled_data"] }
+unicode-normalization = "0.1"
+indexmap = { version = "2.15", features = ["serde"] }
+libc = "0.2"
+log = { version = "0.4", features = ["std"] }
+glib = "0.22"
+gio = "0.22"
+# Not referenced yet: the core drives GTK through `gdk`/`gio`, and the shell that
+# uses the rest of GTK is the next layer up.
+gtk = { version = "0.19", features = ["v3_24"] }
+ureq = { version = "2.12", default-features = false, features = ["tls"] }
+libloading = "0.9.1"
+gdk = "0.19"

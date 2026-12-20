@@ -1,0 +1,16 @@
+# Rust build output
+/rust/target/
+**/*.rs.bk
+
+# Output of install.sh and the release workflow when run from a checkout
+/stage/
+/dist/
+
+# Python bytecode from the bundled extension API and the oracle generators
+__pycache__/
+*.py[cod]
+
+# Editor and OS noise
+.DS_Store
+*.swp
+*~

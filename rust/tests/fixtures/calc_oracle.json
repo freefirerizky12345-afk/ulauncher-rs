@@ -1,0 +1,2805 @@
+{
+ "activations": {
+  "()*2|complete": {
+   "effect": {
+    "type": "effect:do_nothing"
+   },
+   "emitted": []
+  },
+  "()*2|copy": {
+   "effect": {
+    "type": "effect:do_nothing"
+   },
+   "emitted": []
+  },
+  "()*2|unknown": {
+   "effect": {
+    "type": "effect:do_nothing"
+   },
+   "emitted": []
+  },
+  "-pi|complete": {
+   "effect": {
+    "type": "effect:do_nothing"
+   },
+   "emitted": []
+  },
+  "-pi|copy": {
+   "effect": {
+    "type": "effect:close_window"
+   },
+   "emitted": [
+    [
+     "app:copy_and_close",
+     [
+      "-3.141592653589793"
+     ]
+    ]
+   ]
+  },
+  "-pi|unknown": {
+   "effect": {
+    "type": "effect:do_nothing"
+   },
+   "emitted": []
+  },
+  "0x10|complete": {
+   "effect": {
+    "type": "effect:do_nothing"
+   },
+   "emitted": []
+  },
+  "0x10|copy": {
+   "effect": {
+    "type": "effect:close_window"
+   },
+   "emitted": [
+    [
+     "app:copy_and_close",
+     [
+      "16"
+     ]
+    ]
+   ]
+  },
+  "0x10|unknown": {
+   "effect": {
+    "type": "effect:do_nothing"
+   },
+   "emitted": []
+  },
+  "1%0|complete": {
+   "effect": {
+    "type": "effect:do_nothing"
+   },
+   "emitted": []
+  },
+  "1%0|copy": {
+   "effect": {
+    "type": "effect:do_nothing"
+   },
+   "emitted": []
+  },
+  "1%0|unknown": {
+   "effect": {
+    "type": "effect:do_nothing"
+   },
+   "emitted": []
+  },
+  "1/0|complete": {
+   "effect": {
+    "type": "effect:do_nothing"
+   },
+   "emitted": []
+  },
+  "1/0|copy": {
+   "effect": {
+    "type": "effect:do_nothing"
+   },
+   "emitted": []
+  },
+  "1/0|unknown": {
+   "effect": {
+    "type": "effect:do_nothing"
+   },
+   "emitted": []
+  },
+  "2**100000|complete": {
+   "effect": {
+    "type": "effect:do_nothing"
+   },
+   "emitted": []
+  },
+  "2**100000|copy": {
+   "effect": {
+    "type": "effect:do_nothing"
+   },
+   "emitted": []
+  },
+  "2**100000|unknown": {
+   "effect": {
+    "type": "effect:do_nothing"
+   },
+   "emitted": []
+  },
+  "2-2|complete": {
+   "effect": {
+    "type": "effect:do_nothing"
+   },
+   "emitted": []
+  },
+  "2-2|copy": {
+   "effect": {
+    "type": "effect:close_window"
+   },
+   "emitted": [
+    [
+     "app:copy_and_close",
+     [
+      "0"
+     ]
+    ]
+   ]
+  },
+  "2-2|unknown": {
+   "effect": {
+    "type": "effect:do_nothing"
+   },
+   "emitted": []
+  },
+  "2pi|complete": {
+   "effect": {
+    "type": "effect:do_nothing"
+   },
+   "emitted": []
+  },
+  "2pi|copy": {
+   "effect": {
+    "type": "effect:do_nothing"
+   },
+   "emitted": []
+  },
+  "2pi|unknown": {
+   "effect": {
+    "type": "effect:do_nothing"
+   },
+   "emitted": []
+  },
+  "3++|complete": {
+   "effect": {
+    "type": "effect:do_nothing"
+   },
+   "emitted": []
+  },
+  "3++|copy": {
+   "effect": {
+    "type": "effect:do_nothing"
+   },
+   "emitted": []
+  },
+  "3++|unknown": {
+   "effect": {
+    "type": "effect:do_nothing"
+   },
+   "emitted": []
+  },
+  "3+2*|complete": {
+   "effect": {
+    "type": "effect:do_nothing"
+   },
+   "emitted": []
+  },
+  "3+2*|copy": {
+   "effect": {
+    "type": "effect:close_window"
+   },
+   "emitted": [
+    [
+     "app:copy_and_close",
+     [
+      "5"
+     ]
+    ]
+   ]
+  },
+  "3+2*|unknown": {
+   "effect": {
+    "type": "effect:do_nothing"
+   },
+   "emitted": []
+  },
+  "3+2|complete": {
+   "effect": {
+    "type": "effect:do_nothing"
+   },
+   "emitted": []
+  },
+  "3+2|copy": {
+   "effect": {
+    "type": "effect:close_window"
+   },
+   "emitted": [
+    [
+     "app:copy_and_close",
+     [
+      "5"
+     ]
+    ]
+   ]
+  },
+  "3+2|unknown": {
+   "effect": {
+    "type": "effect:do_nothing"
+   },
+   "emitted": []
+  },
+  "5%2|complete": {
+   "effect": {
+    "type": "effect:do_nothing"
+   },
+   "emitted": []
+  },
+  "5%2|copy": {
+   "effect": {
+    "type": "effect:close_window"
+   },
+   "emitted": [
+    [
+     "app:copy_and_close",
+     [
+      "1"
+     ]
+    ]
+   ]
+  },
+  "5%2|unknown": {
+   "effect": {
+    "type": "effect:do_nothing"
+   },
+   "emitted": []
+  },
+  "5*e|complete": {
+   "effect": {
+    "type": "effect:do_nothing"
+   },
+   "emitted": []
+  },
+  "5*e|copy": {
+   "effect": {
+    "type": "effect:close_window"
+   },
+   "emitted": [
+    [
+     "app:copy_and_close",
+     [
+      "13.591409142295225"
+     ]
+    ]
+   ]
+  },
+  "5*e|unknown": {
+   "effect": {
+    "type": "effect:do_nothing"
+   },
+   "emitted": []
+  },
+  "5*pi|complete": {
+   "effect": {
+    "type": "effect:do_nothing"
+   },
+   "emitted": []
+  },
+  "5*pi|copy": {
+   "effect": {
+    "type": "effect:close_window"
+   },
+   "emitted": [
+    [
+     "app:copy_and_close",
+     [
+      "15.707963267948966"
+     ]
+    ]
+   ]
+  },
+  "5*pi|unknown": {
+   "effect": {
+    "type": "effect:do_nothing"
+   },
+   "emitted": []
+  },
+  "5*sqrt(2|complete": {
+   "effect": {
+    "type": "effect:do_nothing"
+   },
+   "emitted": []
+  },
+  "5*sqrt(2|copy": {
+   "effect": {
+    "type": "effect:close_window"
+   },
+   "emitted": [
+    [
+     "app:copy_and_close",
+     [
+      "7.071067811865475"
+     ]
+    ]
+   ]
+  },
+  "5*sqrt(2|unknown": {
+   "effect": {
+    "type": "effect:do_nothing"
+   },
+   "emitted": []
+  },
+  "5*sqrt(|complete": {
+   "effect": {
+    "type": "effect:do_nothing"
+   },
+   "emitted": []
+  },
+  "5*sqrt(|copy": {
+   "effect": {
+    "type": "effect:close_window"
+   },
+   "emitted": [
+    [
+     "app:copy_and_close",
+     [
+      "5"
+     ]
+    ]
+   ]
+  },
+  "5*sqrt(|unknown": {
+   "effect": {
+    "type": "effect:do_nothing"
+   },
+   "emitted": []
+  },
+  "5*sq|complete": {
+   "effect": {
+    "query": "5*sqrt(",
+    "type": "effect:set_query"
+   },
+   "emitted": []
+  },
+  "5*sq|copy": {
+   "effect": {
+    "type": "effect:do_nothing"
+   },
+   "emitted": []
+  },
+  "5*sq|unknown": {
+   "effect": {
+    "type": "effect:do_nothing"
+   },
+   "emitted": []
+  },
+  "5*s|complete": {
+   "effect": {
+    "query": "5*sin(",
+    "type": "effect:set_query"
+   },
+   "emitted": []
+  },
+  "5*s|copy": {
+   "effect": {
+    "type": "effect:do_nothing"
+   },
+   "emitted": []
+  },
+  "5*s|unknown": {
+   "effect": {
+    "type": "effect:do_nothing"
+   },
+   "emitted": []
+  },
+  "6 2|complete": {
+   "effect": {
+    "type": "effect:do_nothing"
+   },
+   "emitted": []
+  },
+  "6 2|copy": {
+   "effect": {
+    "type": "effect:do_nothing"
+   },
+   "emitted": []
+  },
+  "6 2|unknown": {
+   "effect": {
+    "type": "effect:do_nothing"
+   },
+   "emitted": []
+  },
+  "a+b|complete": {
+   "effect": {
+    "type": "effect:do_nothing"
+   },
+   "emitted": []
+  },
+  "a+b|copy": {
+   "effect": {
+    "type": "effect:do_nothing"
+   },
+   "emitted": []
+  },
+  "a+b|unknown": {
+   "effect": {
+    "type": "effect:do_nothing"
+   },
+   "emitted": []
+  },
+  "acos(2)|complete": {
+   "effect": {
+    "type": "effect:do_nothing"
+   },
+   "emitted": []
+  },
+  "acos(2)|copy": {
+   "effect": {
+    "type": "effect:do_nothing"
+   },
+   "emitted": []
+  },
+  "acos(2)|unknown": {
+   "effect": {
+    "type": "effect:do_nothing"
+   },
+   "emitted": []
+  },
+  "gamma(-1)|complete": {
+   "effect": {
+    "type": "effect:do_nothing"
+   },
+   "emitted": []
+  },
+  "gamma(-1)|copy": {
+   "effect": {
+    "type": "effect:do_nothing"
+   },
+   "emitted": []
+  },
+  "gamma(-1)|unknown": {
+   "effect": {
+    "type": "effect:do_nothing"
+   },
+   "emitted": []
+  },
+  "ln(0)|complete": {
+   "effect": {
+    "type": "effect:do_nothing"
+   },
+   "emitted": []
+  },
+  "ln(0)|copy": {
+   "effect": {
+    "type": "effect:do_nothing"
+   },
+   "emitted": []
+  },
+  "ln(0)|unknown": {
+   "effect": {
+    "type": "effect:do_nothing"
+   },
+   "emitted": []
+  },
+  "pi|complete": {
+   "effect": {
+    "type": "effect:do_nothing"
+   },
+   "emitted": []
+  },
+  "pi|copy": {
+   "effect": {
+    "type": "effect:close_window"
+   },
+   "emitted": [
+    [
+     "app:copy_and_close",
+     [
+      "3.141592653589793"
+     ]
+    ]
+   ]
+  },
+  "pi|unknown": {
+   "effect": {
+    "type": "effect:do_nothing"
+   },
+   "emitted": []
+  },
+  "sqrt()+1|complete": {
+   "effect": {
+    "type": "effect:do_nothing"
+   },
+   "emitted": []
+  },
+  "sqrt()+1|copy": {
+   "effect": {
+    "type": "effect:do_nothing"
+   },
+   "emitted": []
+  },
+  "sqrt()+1|unknown": {
+   "effect": {
+    "type": "effect:do_nothing"
+   },
+   "emitted": []
+  },
+  "sqrt(-1)|complete": {
+   "effect": {
+    "type": "effect:do_nothing"
+   },
+   "emitted": []
+  },
+  "sqrt(-1)|copy": {
+   "effect": {
+    "type": "effect:do_nothing"
+   },
+   "emitted": []
+  },
+  "sqrt(-1)|unknown": {
+   "effect": {
+    "type": "effect:do_nothing"
+   },
+   "emitted": []
+  }
+ },
+ "descriptions": {
+  "acos": "Arc cosine (radians)",
+  "acosh": "Inverse hyperbolic cosine",
+  "asin": "Arc sine (radians)",
+  "asinh": "Inverse hyperbolic sine",
+  "atan": "Arc tangent (radians)",
+  "atanh": "Inverse hyperbolic tangent",
+  "cos": "Cosine (radians)",
+  "cosh": "Hyperbolic cosine",
+  "e": "Euler's number (2.71828...)",
+  "erf": "Error function",
+  "erfc": "Complementary error function",
+  "exp": "Exponential (e to the power of x)",
+  "gamma": "Gamma function",
+  "lgamma": "Natural logarithm of the gamma function",
+  "ln": "Natural logarithm",
+  "log10": "Base-10 logarithm",
+  "pi": "Pi (3.14159...)",
+  "sin": "Sine (radians)",
+  "sinh": "Hyperbolic sine",
+  "sqrt": "Square root",
+  "tan": "Tangent (radians)",
+  "tanh": "Hyperbolic tangent"
+ },
+ "entries": [
+  {
+   "completions": [],
+   "enabled": true,
+   "eval": "5",
+   "matches": true,
+   "normalized": "5",
+   "query": "5"
+  },
+  {
+   "completions": [],
+   "enabled": true,
+   "eval": "-5",
+   "matches": true,
+   "normalized": "-5",
+   "query": "-5"
+  },
+  {
+   "completions": [],
+   "enabled": true,
+   "eval": "0",
+   "matches": true,
+   "normalized": "0",
+   "query": "0"
+  },
+  {
+   "completions": [],
+   "enabled": true,
+   "eval": "0",
+   "matches": true,
+   "normalized": "-0.0",
+   "query": "-0.0"
+  },
+  {
+   "completions": [],
+   "enabled": true,
+   "eval": "0",
+   "matches": true,
+   "normalized": "0.0",
+   "query": "0.0"
+  },
+  {
+   "completions": [],
+   "enabled": true,
+   "eval": "0.5",
+   "matches": true,
+   "normalized": ".5",
+   "query": ".5"
+  },
+  {
+   "completions": [],
+   "enabled": true,
+   "eval": "5",
+   "matches": true,
+   "normalized": "5",
+   "query": "5."
+  },
+  {
+   "completions": [],
+   "enabled": true,
+   "eval": "5000",
+   "matches": true,
+   "normalized": "5.e3",
+   "query": "5.e3"
+  },
+  {
+   "completions": [],
+   "enabled": true,
+   "eval": "10000000000000000",
+   "matches": true,
+   "normalized": "1e16",
+   "query": "1e16"
+  },
+  {
+   "completions": [],
+   "enabled": true,
+   "eval": "1E-7",
+   "matches": true,
+   "normalized": "1e-7",
+   "query": "1e-7"
+  },
+  {
+   "completions": [],
+   "enabled": true,
+   "eval": "0",
+   "matches": true,
+   "normalized": "1e-400",
+   "query": "1e-400"
+  },
+  {
+   "completions": [],
+   "enabled": true,
+   "eval_error": "OverflowError",
+   "matches": true,
+   "normalized": "1e1000",
+   "query": "1e1000"
+  },
+  {
+   "completions": [],
+   "enabled": true,
+   "eval": "0.0015",
+   "matches": true,
+   "normalized": "1.5e-3",
+   "query": "1.5e-3"
+  },
+  {
+   "completions": [],
+   "enabled": true,
+   "eval": "1500",
+   "matches": true,
+   "normalized": "1.5E+3",
+   "query": "1.5E+3"
+  },
+  {
+   "completions": [],
+   "enabled": true,
+   "eval": "0.5",
+   "matches": true,
+   "normalized": "5e-1",
+   "query": "5e-1"
+  },
+  {
+   "completions": [],
+   "enabled": true,
+   "eval": "1000",
+   "matches": true,
+   "normalized": "1_000",
+   "query": "1_000"
+  },
+  {
+   "completions": [],
+   "enabled": true,
+   "eval": "10.5",
+   "matches": true,
+   "normalized": "1_0.5",
+   "query": "1_0.5"
+  },
+  {
+   "completions": [],
+   "enabled": true,
+   "eval": "16",
+   "matches": true,
+   "normalized": "0x10",
+   "query": "0x10"
+  },
+  {
+   "completions": [],
+   "enabled": true,
+   "eval": "15",
+   "matches": true,
+   "normalized": "0o17",
+   "query": "0o17"
+  },
+  {
+   "completions": [],
+   "enabled": true,
+   "eval": "5",
+   "matches": true,
+   "normalized": "0b101",
+   "query": "0b101"
+  },
+  {
+   "completions": [],
+   "enabled": true,
+   "eval": "4",
+   "matches": true,
+   "normalized": "0b11+0x1",
+   "query": "0b11+0x1"
+  },
+  {
+   "completions": [],
+   "enabled": true,
+   "eval": "123456789012345678901234567890",
+   "matches": true,
+   "normalized": "123456789012345678901234567890",
+   "query": "123456789012345678901234567890"
+  },
+  {
+   "completions": [],
+   "enabled": true,
+   "eval": "1.234567890123457",
+   "matches": true,
+   "normalized": "1.234567890123456789",
+   "query": "1.234567890123456789"
+  },
+  {
+   "completions": [],
+   "enabled": true,
+   "eval": "5",
+   "matches": true,
+   "normalized": "3+2",
+   "query": "3+2"
+  },
+  {
+   "completions": [],
+   "enabled": true,
+   "eval": "5",
+   "matches": true,
+   "normalized": "3+2",
+   "query": "3+2*"
+  },
+  {
+   "completions": [],
+   "enabled": true,
+   "eval": "0",
+   "matches": true,
+   "normalized": "2-2",
+   "query": "2-2"
+  },
+  {
+   "completions": [],
+   "enabled": true,
+   "eval": "1",
+   "matches": true,
+   "normalized": "5%2",
+   "query": "5%2"
+  },
+  {
+   "completions": [],
+   "enabled": true,
+   "eval": "64",
+   "matches": true,
+   "normalized": "2**6",
+   "query": "2**6"
+  },
+  {
+   "completions": [],
+   "enabled": true,
+   "eval": "64",
+   "matches": true,
+   "normalized": "2**6",
+   "query": "2^6"
+  },
+  {
+   "completions": [],
+   "enabled": true,
+   "eval": "0.5",
+   "matches": true,
+   "normalized": "2**-1",
+   "query": "2**-1"
+  },
+  {
+   "completions": [],
+   "enabled": true,
+   "eval": "1.414213562373095",
+   "matches": true,
+   "normalized": "2**0.5",
+   "query": "2**0.5"
+  },
+  {
+   "completions": [],
+   "enabled": true,
+   "eval": "0.01",
+   "matches": true,
+   "normalized": "10**-2",
+   "query": "10**-2"
+  },
+  {
+   "completions": [],
+   "enabled": true,
+   "eval": "4",
+   "matches": true,
+   "normalized": "(-2)**2",
+   "query": "(-2)**2"
+  },
+  {
+   "completions": [],
+   "enabled": true,
+   "eval": "-4",
+   "matches": true,
+   "normalized": "-2**2",
+   "query": "-2**2"
+  },
+  {
+   "completions": [],
+   "enabled": true,
+   "eval": "512",
+   "matches": true,
+   "normalized": "2**3**2",
+   "query": "2**3**2"
+  },
+  {
+   "completions": [],
+   "enabled": true,
+   "eval_error": "TypeError",
+   "matches": true,
+   "normalized": "5//2",
+   "query": "5//2"
+  },
+  {
+   "completions": [],
+   "enabled": true,
+   "eval_error": "TypeError",
+   "matches": true,
+   "normalized": "5<<2",
+   "query": "5<<2"
+  },
+  {
+   "completions": [],
+   "enabled": true,
+   "eval_error": "TypeError",
+   "matches": true,
+   "normalized": "5@2",
+   "query": "5@2"
+  },
+  {
+   "completions": [],
+   "enabled": true,
+   "eval_error": "TypeError",
+   "matches": true,
+   "normalized": "1+~5",
+   "query": "1+~5"
+  },
+  {
+   "completions": [],
+   "enabled": false,
+   "eval_error": "TypeError",
+   "matches": false,
+   "normalized": "~5",
+   "query": "~5"
+  },
+  {
+   "completions": [],
+   "enabled": true,
+   "eval_error": "TypeError",
+   "matches": true,
+   "normalized": "5&3",
+   "query": "5&3"
+  },
+  {
+   "completions": [],
+   "enabled": true,
+   "eval_error": "TypeError",
+   "matches": true,
+   "normalized": "5|3",
+   "query": "5|3"
+  },
+  {
+   "completions": [],
+   "enabled": true,
+   "eval": "125",
+   "matches": true,
+   "normalized": "5**3",
+   "query": "5^3"
+  },
+  {
+   "completions": [],
+   "enabled": true,
+   "eval": "5",
+   "matches": true,
+   "normalized": "--5",
+   "query": "--5"
+  },
+  {
+   "completions": [],
+   "enabled": false,
+   "eval_error": "TypeError",
+   "matches": false,
+   "normalized": "+2",
+   "query": "+2"
+  },
+  {
+   "completions": [],
+   "enabled": false,
+   "eval_error": "TypeError",
+   "matches": false,
+   "normalized": "+pi",
+   "query": "+pi"
+  },
+  {
+   "completions": [],
+   "enabled": true,
+   "eval": "-1.5",
+   "matches": true,
+   "normalized": "-2*3/2**2%3",
+   "query": "-2*3/2**2%3"
+  },
+  {
+   "completions": [],
+   "enabled": true,
+   "eval": "5",
+   "matches": true,
+   "normalized": "5",
+   "query": "5+"
+  },
+  {
+   "completions": [],
+   "enabled": true,
+   "eval": "5",
+   "matches": true,
+   "normalized": "5",
+   "query": "5-"
+  },
+  {
+   "completions": [],
+   "enabled": false,
+   "eval_error": "SyntaxError",
+   "matches": false,
+   "normalized": "5-",
+   "query": "5--"
+  },
+  {
+   "completions": [],
+   "enabled": false,
+   "eval_error": "SyntaxError",
+   "matches": false,
+   "normalized": "5*",
+   "query": "5*-"
+  },
+  {
+   "completions": [],
+   "enabled": false,
+   "eval_error": "SyntaxError",
+   "matches": false,
+   "normalized": "*5",
+   "query": "*5"
+  },
+  {
+   "completions": [],
+   "enabled": true,
+   "eval": "5",
+   "matches": true,
+   "normalized": "5",
+   "query": "5**"
+  },
+  {
+   "completions": [],
+   "enabled": true,
+   "eval": "7",
+   "matches": true,
+   "normalized": "7",
+   "query": "7 **"
+  },
+  {
+   "completions": [],
+   "enabled": true,
+   "eval": "7",
+   "matches": true,
+   "normalized": "(7)",
+   "query": "(7"
+  },
+  {
+   "completions": [],
+   "enabled": true,
+   "eval_error": "DivisionByZero",
+   "matches": true,
+   "normalized": "(5/0)",
+   "query": "(5/0"
+  },
+  {
+   "completions": [],
+   "enabled": true,
+   "eval": "5",
+   "matches": true,
+   "normalized": "5",
+   "query": "5*sqrt("
+  },
+  {
+   "completions": [],
+   "enabled": false,
+   "eval_error": "SyntaxError",
+   "matches": false,
+   "normalized": "",
+   "query": "sin("
+  },
+  {
+   "completions": [],
+   "enabled": true,
+   "eval": "5",
+   "matches": true,
+   "normalized": "5",
+   "query": "5*sin("
+  },
+  {
+   "completions": [],
+   "enabled": false,
+   "eval_error": "TypeError",
+   "matches": false,
+   "normalized": "5*foo",
+   "query": "5*foo("
+  },
+  {
+   "completions": [],
+   "enabled": false,
+   "eval_error": "TypeError",
+   "matches": false,
+   "normalized": "7-zip",
+   "query": "7-zip("
+  },
+  {
+   "completions": [],
+   "enabled": false,
+   "eval_error": "TypeError",
+   "matches": false,
+   "normalized": "5*mysin",
+   "query": "5*mysin("
+  },
+  {
+   "completions": [],
+   "enabled": true,
+   "eval_error": "IndexError",
+   "matches": true,
+   "normalized": "sqrt()",
+   "query": "sqrt()"
+  },
+  {
+   "completions": [],
+   "enabled": false,
+   "eval_error": "TypeError",
+   "matches": false,
+   "normalized": "()",
+   "query": "()"
+  },
+  {
+   "completions": [],
+   "enabled": false,
+   "eval_error": "SyntaxError",
+   "matches": false,
+   "normalized": "",
+   "query": "("
+  },
+  {
+   "completions": [],
+   "enabled": false,
+   "eval_error": "SyntaxError",
+   "matches": false,
+   "normalized": ")",
+   "query": ")"
+  },
+  {
+   "completions": [],
+   "enabled": false,
+   "eval_error": "SyntaxError",
+   "matches": false,
+   "normalized": "(5))",
+   "query": "(5))"
+  },
+  {
+   "completions": [],
+   "enabled": false,
+   "eval_error": "SyntaxError",
+   "matches": false,
+   "normalized": "5)",
+   "query": "5)"
+  },
+  {
+   "completions": [],
+   "enabled": true,
+   "eval": "1",
+   "matches": true,
+   "normalized": "1",
+   "query": "1."
+  },
+  {
+   "completions": [],
+   "enabled": false,
+   "eval_error": "SyntaxError",
+   "matches": false,
+   "normalized": "1e",
+   "query": "1e"
+  },
+  {
+   "completions": [],
+   "enabled": false,
+   "eval_error": "SyntaxError",
+   "matches": false,
+   "normalized": "1e",
+   "query": "1e+"
+  },
+  {
+   "completions": [],
+   "enabled": false,
+   "eval_error": "SyntaxError",
+   "matches": false,
+   "normalized": "1.2.3",
+   "query": "1.2.3"
+  },
+  {
+   "completions": [],
+   "enabled": false,
+   "eval_error": "SyntaxError",
+   "matches": false,
+   "normalized": "5..2",
+   "query": "5..2"
+  },
+  {
+   "completions": [],
+   "enabled": false,
+   "eval_error": "TypeError",
+   "matches": false,
+   "normalized": "sqrt(*2)",
+   "query": "sqrt(*2)"
+  },
+  {
+   "completions": [],
+   "enabled": false,
+   "eval": "3.141592653589793",
+   "matches": false,
+   "normalized": "pi",
+   "query": "pi"
+  },
+  {
+   "completions": [],
+   "enabled": true,
+   "eval": "-3.141592653589793",
+   "matches": true,
+   "normalized": "-pi",
+   "query": "-pi"
+  },
+  {
+   "completions": [],
+   "enabled": false,
+   "eval": "2.718281828459045",
+   "matches": false,
+   "normalized": "e",
+   "query": "e"
+  },
+  {
+   "completions": [
+    [
+     "erf",
+     "-erf("
+    ],
+    [
+     "erfc",
+     "-erfc("
+    ],
+    [
+     "exp",
+     "-exp("
+    ]
+   ],
+   "enabled": true,
+   "eval": "-2.718281828459045",
+   "matches": true,
+   "normalized": "-e",
+   "query": "-e"
+  },
+  {
+   "completions": [],
+   "enabled": true,
+   "eval": "6.283185307179586",
+   "matches": true,
+   "normalized": "pi * 2",
+   "query": "pi * 2"
+  },
+  {
+   "completions": [],
+   "enabled": true,
+   "eval": "6.283185307179586",
+   "matches": true,
+   "normalized": "pi*2",
+   "query": "pi*2"
+  },
+  {
+   "completions": [],
+   "enabled": true,
+   "eval": "7.389056098930649",
+   "matches": true,
+   "normalized": "e**2",
+   "query": "e**2"
+  },
+  {
+   "completions": [],
+   "enabled": true,
+   "eval": "7.38905609893065",
+   "matches": true,
+   "normalized": "exp(2)",
+   "query": "exp(2)"
+  },
+  {
+   "completions": [],
+   "enabled": true,
+   "eval": "1.414213562373095",
+   "matches": true,
+   "normalized": "sqrt(2)",
+   "query": "sqrt(2)"
+  },
+  {
+   "completions": [],
+   "enabled": true,
+   "eval": "1.51657508881031",
+   "matches": true,
+   "normalized": "sqrt(2.3)",
+   "query": "sqrt(2,3)"
+  },
+  {
+   "completions": [],
+   "enabled": true,
+   "eval_error": "IndexError",
+   "matches": true,
+   "normalized": "sqrt(x=1)",
+   "query": "sqrt(x=1)"
+  },
+  {
+   "completions": [],
+   "enabled": true,
+   "eval": "1.414213562373095",
+   "matches": true,
+   "normalized": "(sqrt)(2)",
+   "query": "(sqrt)(2)"
+  },
+  {
+   "completions": [],
+   "enabled": true,
+   "eval": "0",
+   "matches": true,
+   "normalized": "sin(pi)",
+   "query": "sin(pi)"
+  },
+  {
+   "completions": [],
+   "enabled": true,
+   "eval": "2",
+   "matches": true,
+   "normalized": "1+sin(pi/2)",
+   "query": "1+sin(pi/2)"
+  },
+  {
+   "completions": [],
+   "enabled": true,
+   "eval": "100",
+   "matches": true,
+   "normalized": "exp(ln(100))",
+   "query": "exp(ln(100))"
+  },
+  {
+   "completions": [],
+   "enabled": true,
+   "eval": "1000000",
+   "matches": true,
+   "normalized": "exp(ln(1000000))",
+   "query": "exp(ln(1000000))"
+  },
+  {
+   "completions": [],
+   "enabled": true,
+   "eval": "120",
+   "matches": true,
+   "normalized": "gamma(6)",
+   "query": "gamma(6)"
+  },
+  {
+   "completions": [],
+   "enabled": true,
+   "eval": "0.693147180559945",
+   "matches": true,
+   "normalized": "lgamma(3)",
+   "query": "lgamma(3)"
+  },
+  {
+   "completions": [],
+   "enabled": true,
+   "eval": "0.693147180559945",
+   "matches": true,
+   "normalized": "ln(gamma(3))",
+   "query": "ln(gamma(3))"
+  },
+  {
+   "completions": [],
+   "enabled": true,
+   "eval": "60.881335340323825",
+   "matches": true,
+   "normalized": "pi * 2 + exp(4)",
+   "query": "pi * 2 + exp(4)"
+  },
+  {
+   "completions": [],
+   "enabled": true,
+   "eval": "1.531027060212625",
+   "matches": true,
+   "normalized": "log10(e) / cos(5)",
+   "query": "log10(e) / cos(5)"
+  },
+  {
+   "completions": [],
+   "enabled": true,
+   "eval": "0.561155145812412",
+   "matches": true,
+   "normalized": "cos(tanh(tan(2)))",
+   "query": "cos(tanh(tan(2"
+  },
+  {
+   "completions": [],
+   "enabled": true,
+   "eval": "0.69952164434852",
+   "matches": true,
+   "normalized": "atan(sin(erf(8)))",
+   "query": "atan(sin(erf(8"
+  },
+  {
+   "completions": [],
+   "enabled": true,
+   "eval": "1.004024487774208",
+   "matches": true,
+   "normalized": "cosh(erfc(1.2))",
+   "query": "cosh(erfc(1.2))"
+  },
+  {
+   "completions": [],
+   "enabled": true,
+   "eval": "0.671757384841459",
+   "matches": true,
+   "normalized": "asin(acosh(1.2))",
+   "query": "asin(acosh(1.2))"
+  },
+  {
+   "completions": [],
+   "enabled": true,
+   "eval": "1.436961780213685",
+   "matches": true,
+   "normalized": "sinh(acos(0.4))",
+   "query": "sinh(acos(0.4"
+  },
+  {
+   "completions": [],
+   "enabled": true,
+   "eval": "3.6073243982894",
+   "matches": true,
+   "normalized": "asinh(6) + atanh(0.9) + ln(0.7)",
+   "query": "asinh(6) + atanh(0.9) + ln(0.7)"
+  },
+  {
+   "completions": [],
+   "enabled": true,
+   "eval": "0.561155145812412",
+   "matches": true,
+   "normalized": "cos(tanh(tan(2)))",
+   "query": "cos(tanh(tan(2)))"
+  },
+  {
+   "completions": [],
+   "enabled": true,
+   "eval": "0.549306144334055",
+   "matches": true,
+   "normalized": "atanh(0.5)",
+   "query": "atanh(0.5)"
+  },
+  {
+   "completions": [],
+   "enabled": true,
+   "eval": "0.842700792949715",
+   "matches": true,
+   "normalized": "erf(1)",
+   "query": "erf(1)"
+  },
+  {
+   "completions": [],
+   "enabled": true,
+   "eval": "0",
+   "matches": true,
+   "normalized": "erfc(26.5)",
+   "query": "erfc(26.5)"
+  },
+  {
+   "completions": [],
+   "enabled": true,
+   "eval": "0",
+   "matches": true,
+   "normalized": "erfc(27)",
+   "query": "erfc(27)"
+  },
+  {
+   "completions": [],
+   "enabled": true,
+   "eval": "690.775527898213682",
+   "matches": true,
+   "normalized": "lgamma(1e-300)",
+   "query": "lgamma(1e-300)"
+  },
+  {
+   "completions": [],
+   "enabled": true,
+   "eval": "94833675668248010103140185664032224370855150766708733537179361820002390419188702842785662507091989622394217171368103739999991870220952182243717416722450677518979955844525974741455927194556498675258656654544487147315109501092797607732209467754939801677061789959308837509081479636845391055228355217316357603328",
+   "matches": true,
+   "normalized": "gamma(171.5)",
+   "query": "gamma(171.5)"
+  },
+  {
+   "completions": [],
+   "enabled": true,
+   "eval": "2.363271801207354",
+   "matches": true,
+   "normalized": "gamma(-1.5)",
+   "query": "gamma(-1.5)"
+  },
+  {
+   "completions": [],
+   "enabled": true,
+   "eval": "9.513507698668732",
+   "matches": true,
+   "normalized": "gamma(0.1)",
+   "query": "gamma(0.1)"
+  },
+  {
+   "completions": [],
+   "enabled": true,
+   "eval": "36.666666666666667",
+   "matches": true,
+   "normalized": "110 / 3",
+   "query": "110 / 3"
+  },
+  {
+   "completions": [],
+   "enabled": true,
+   "eval": "3.3",
+   "matches": true,
+   "normalized": "1.1 + 2.2",
+   "query": "1.1 + 2.2"
+  },
+  {
+   "completions": [],
+   "enabled": true,
+   "eval": "0.3",
+   "matches": true,
+   "normalized": "0.1+0.2",
+   "query": "0.1+0.2"
+  },
+  {
+   "completions": [],
+   "enabled": true,
+   "eval": "10.4",
+   "matches": true,
+   "normalized": "3.300 + 7.1",
+   "query": "3.300 + 7.1"
+  },
+  {
+   "completions": [],
+   "enabled": true,
+   "eval": "9",
+   "matches": true,
+   "normalized": "5.5 + 3.50",
+   "query": "5.5 + 3.50"
+  },
+  {
+   "completions": [],
+   "enabled": true,
+   "eval": "3.333333333333333",
+   "matches": true,
+   "normalized": "10 / 3.0",
+   "query": "10 / 3.0"
+  },
+  {
+   "completions": [],
+   "enabled": true,
+   "eval": "0.333333333333333",
+   "matches": true,
+   "normalized": "1/3",
+   "query": "1/3"
+  },
+  {
+   "completions": [],
+   "enabled": true,
+   "eval": "8",
+   "matches": true,
+   "normalized": "12 / 1.5",
+   "query": "12 / 1,5"
+  },
+  {
+   "completions": [],
+   "enabled": true,
+   "eval": "1000000000000000000000000000000",
+   "matches": true,
+   "normalized": "10**30",
+   "query": "10^30"
+  },
+  {
+   "completions": [],
+   "enabled": true,
+   "eval": "1125899906842624",
+   "matches": true,
+   "normalized": "2**50",
+   "query": "2^50"
+  },
+  {
+   "completions": [],
+   "enabled": true,
+   "eval": "10511037747648833807375964230000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+   "matches": true,
+   "normalized": "2**3322",
+   "query": "2^3322"
+  },
+  {
+   "completions": [],
+   "enabled": true,
+   "eval": "10000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+   "matches": true,
+   "normalized": "10**1000",
+   "query": "10^1000"
+  },
+  {
+   "completions": [],
+   "enabled": true,
+   "eval": "123456789012345.67",
+   "matches": true,
+   "normalized": "123456789012345.6789",
+   "query": "123456789012345.6789"
+  },
+  {
+   "completions": [],
+   "enabled": true,
+   "eval": "10000000000000.5",
+   "matches": true,
+   "normalized": "10000000000000.5",
+   "query": "10000000000000.5"
+  },
+  {
+   "completions": [],
+   "enabled": true,
+   "eval": "1000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+   "matches": true,
+   "normalized": "1e308*10",
+   "query": "1e308*10"
+  },
+  {
+   "completions": [],
+   "enabled": true,
+   "eval": "1823",
+   "matches": true,
+   "normalized": "0.5e3+ (11**3+-2**3)",
+   "query": "0.5e3+ (11**3+-2^3)"
+  },
+  {
+   "completions": [],
+   "enabled": true,
+   "eval": "-746783697482040087065919508400000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+   "matches": true,
+   "normalized": "1 + 2*3**(4**5) / (6 + -7)",
+   "query": "1 + 2*3**(4^5) / (6 + -7)"
+  },
+  {
+   "completions": [],
+   "enabled": true,
+   "eval": "2",
+   "matches": true,
+   "normalized": "sqrt(2)**2",
+   "query": "sqrt(2)**2"
+  },
+  {
+   "completions": [],
+   "enabled": true,
+   "eval": "2.378414230005442",
+   "matches": true,
+   "normalized": "sqrt(2)**2.5",
+   "query": "sqrt(2)**2.5"
+  },
+  {
+   "completions": [],
+   "enabled": true,
+   "eval": "55",
+   "matches": true,
+   "normalized": "5.5 * 10",
+   "query": "5.5 * 10"
+  },
+  {
+   "completions": [],
+   "enabled": true,
+   "eval_error": "DivisionByZero",
+   "matches": true,
+   "normalized": "1/0",
+   "query": "1/0"
+  },
+  {
+   "completions": [],
+   "enabled": true,
+   "eval_error": "DivisionByZero",
+   "matches": true,
+   "normalized": "(5/0)",
+   "query": "(5/0"
+  },
+  {
+   "completions": [],
+   "enabled": true,
+   "eval_error": "DivisionByZero",
+   "matches": true,
+   "normalized": "0.5/0",
+   "query": "0.5/0"
+  },
+  {
+   "completions": [],
+   "enabled": true,
+   "eval_error": "InvalidOperation",
+   "matches": true,
+   "normalized": "1%0",
+   "query": "1%0"
+  },
+  {
+   "completions": [],
+   "enabled": true,
+   "eval_error": "InvalidOperation",
+   "matches": true,
+   "normalized": "0**0",
+   "query": "0**0"
+  },
+  {
+   "completions": [],
+   "enabled": true,
+   "eval_error": "OverflowError",
+   "matches": true,
+   "normalized": "0**-1",
+   "query": "0**-1"
+  },
+  {
+   "completions": [],
+   "enabled": true,
+   "eval_error": "InvalidOperation",
+   "matches": true,
+   "normalized": "sqrt(-1)",
+   "query": "sqrt(-1)"
+  },
+  {
+   "completions": [],
+   "enabled": true,
+   "eval_error": "OverflowError",
+   "matches": true,
+   "normalized": "ln(0)",
+   "query": "ln(0)"
+  },
+  {
+   "completions": [],
+   "enabled": true,
+   "eval_error": "OverflowError",
+   "matches": true,
+   "normalized": "log10(0)",
+   "query": "log10(0)"
+  },
+  {
+   "completions": [],
+   "enabled": true,
+   "eval_error": "ValueError",
+   "matches": true,
+   "normalized": "acos(2)",
+   "query": "acos(2)"
+  },
+  {
+   "completions": [],
+   "enabled": true,
+   "eval_error": "ValueError",
+   "matches": true,
+   "normalized": "asin(2)",
+   "query": "asin(2)"
+  },
+  {
+   "completions": [],
+   "enabled": true,
+   "eval_error": "ValueError",
+   "matches": true,
+   "normalized": "atanh(1)",
+   "query": "atanh(1)"
+  },
+  {
+   "completions": [],
+   "enabled": true,
+   "eval_error": "ValueError",
+   "matches": true,
+   "normalized": "acosh(0.5)",
+   "query": "acosh(0.5)"
+  },
+  {
+   "completions": [],
+   "enabled": true,
+   "eval_error": "ValueError",
+   "matches": true,
+   "normalized": "gamma(-1)",
+   "query": "gamma(-1)"
+  },
+  {
+   "completions": [],
+   "enabled": true,
+   "eval_error": "ValueError",
+   "matches": true,
+   "normalized": "gamma(0)",
+   "query": "gamma(0)"
+  },
+  {
+   "completions": [],
+   "enabled": true,
+   "eval_error": "OverflowError",
+   "matches": true,
+   "normalized": "sinh(1e300)",
+   "query": "sinh(1e300)"
+  },
+  {
+   "completions": [],
+   "enabled": true,
+   "eval_error": "OverflowError",
+   "matches": true,
+   "normalized": "2**100000",
+   "query": "2**100000"
+  },
+  {
+   "completions": [],
+   "enabled": true,
+   "eval_error": "OverflowError",
+   "matches": true,
+   "normalized": "2**1000000",
+   "query": "2**1000000"
+  },
+  {
+   "completions": [],
+   "enabled": false,
+   "eval_error": "SyntaxError",
+   "matches": false,
+   "normalized": "3+",
+   "query": "3++"
+  },
+  {
+   "completions": [],
+   "enabled": false,
+   "eval_error": "SyntaxError",
+   "matches": false,
+   "normalized": "6 2",
+   "query": "6 2"
+  },
+  {
+   "completions": [],
+   "enabled": false,
+   "eval_error": "TypeError",
+   "matches": false,
+   "normalized": "()*2",
+   "query": "()*2"
+  },
+  {
+   "completions": [],
+   "enabled": false,
+   "eval_error": "TypeError",
+   "matches": false,
+   "normalized": "a+b",
+   "query": "a+b"
+  },
+  {
+   "completions": [],
+   "enabled": true,
+   "eval_error": "IndexError",
+   "matches": true,
+   "normalized": "sqrt()+1",
+   "query": "sqrt()+1"
+  },
+  {
+   "completions": [],
+   "enabled": false,
+   "eval_error": "SyntaxError",
+   "matches": false,
+   "normalized": "2pi",
+   "query": "2pi"
+  },
+  {
+   "completions": [],
+   "enabled": false,
+   "eval_error": "InvalidOperation",
+   "matches": false,
+   "normalized": "1j",
+   "query": "1j"
+  },
+  {
+   "completions": [],
+   "enabled": false,
+   "eval_error": "InvalidOperation",
+   "matches": false,
+   "normalized": "1+1j",
+   "query": "1+1j"
+  },
+  {
+   "completions": [],
+   "enabled": false,
+   "eval_error": "InvalidOperation",
+   "matches": false,
+   "normalized": "True+1",
+   "query": "True+1"
+  },
+  {
+   "completions": [],
+   "enabled": false,
+   "eval_error": "InvalidOperation",
+   "matches": false,
+   "normalized": "'a'+'b'",
+   "query": "'a'+'b'"
+  },
+  {
+   "completions": [],
+   "enabled": false,
+   "eval_error": "TypeError",
+   "matches": false,
+   "normalized": "1<2",
+   "query": "1<2"
+  },
+  {
+   "completions": [],
+   "enabled": false,
+   "eval_error": "TypeError",
+   "matches": false,
+   "normalized": "1+(2 and 3)",
+   "query": "1+(2 and 3)"
+  },
+  {
+   "completions": [],
+   "enabled": false,
+   "eval_error": "TypeError",
+   "matches": false,
+   "normalized": "1 if 2 else 3",
+   "query": "1 if 2 else 3"
+  },
+  {
+   "completions": [
+    [
+     "sin",
+     "5*sin("
+    ],
+    [
+     "sinh",
+     "5*sinh("
+    ],
+    [
+     "sqrt",
+     "5*sqrt("
+    ]
+   ],
+   "enabled": false,
+   "eval_error": "TypeError",
+   "matches": true,
+   "normalized": "5*s",
+   "query": "5*s"
+  },
+  {
+   "completions": [
+    [
+     "sqrt",
+     "5*sqrt("
+    ]
+   ],
+   "enabled": false,
+   "eval_error": "TypeError",
+   "matches": true,
+   "normalized": "5*sq",
+   "query": "5*sq"
+  },
+  {
+   "completions": [
+    [
+     "sqrt",
+     "5*sqrt("
+    ]
+   ],
+   "enabled": false,
+   "eval_error": "TypeError",
+   "matches": true,
+   "normalized": "5*sqrt",
+   "query": "5*sqrt"
+  },
+  {
+   "completions": [
+    [
+     "sin",
+     "5 * sin("
+    ],
+    [
+     "sinh",
+     "5 * sinh("
+    ]
+   ],
+   "enabled": false,
+   "eval_error": "TypeError",
+   "matches": true,
+   "normalized": "5 * si",
+   "query": "5 * si"
+  },
+  {
+   "completions": [
+    [
+     "cos",
+     "2*sqrt(3)+cos("
+    ],
+    [
+     "cosh",
+     "2*sqrt(3)+cosh("
+    ]
+   ],
+   "enabled": false,
+   "eval_error": "TypeError",
+   "matches": true,
+   "normalized": "2*sqrt(3)+co",
+   "query": "2*sqrt(3)+co"
+  },
+  {
+   "completions": [
+    [
+     "sin",
+     "sqrt(sin("
+    ],
+    [
+     "sinh",
+     "sqrt(sinh("
+    ],
+    [
+     "sqrt",
+     "sqrt(sqrt("
+    ]
+   ],
+   "enabled": false,
+   "eval_error": "TypeError",
+   "matches": true,
+   "normalized": "sqrt(s)",
+   "query": "sqrt(s"
+  },
+  {
+   "completions": [
+    [
+     "cos",
+     "(cos("
+    ],
+    [
+     "cosh",
+     "(cosh("
+    ]
+   ],
+   "enabled": false,
+   "eval_error": "TypeError",
+   "matches": true,
+   "normalized": "(co)",
+   "query": "(co"
+  },
+  {
+   "completions": [
+    [
+     "sin",
+     "-sin("
+    ],
+    [
+     "sinh",
+     "-sinh("
+    ],
+    [
+     "sqrt",
+     "-sqrt("
+    ]
+   ],
+   "enabled": false,
+   "eval_error": "TypeError",
+   "matches": true,
+   "normalized": "-s",
+   "query": "-s"
+  },
+  {
+   "completions": [
+    [
+     "sqrt",
+     "5*sqrt("
+    ]
+   ],
+   "enabled": false,
+   "eval_error": "TypeError",
+   "matches": true,
+   "normalized": "5*st",
+   "query": "5*st"
+  },
+  {
+   "completions": [
+    [
+     "acosh",
+     "5*acosh("
+    ],
+    [
+     "asinh",
+     "5*asinh("
+    ],
+    [
+     "atanh",
+     "5*atanh("
+    ]
+   ],
+   "enabled": false,
+   "eval_error": "TypeError",
+   "matches": true,
+   "normalized": "5*ah",
+   "query": "5*ah"
+  },
+  {
+   "completions": [],
+   "enabled": false,
+   "eval_error": "SyntaxError",
+   "matches": false,
+   "normalized": "0ad",
+   "query": "0ad"
+  },
+  {
+   "completions": [],
+   "enabled": false,
+   "eval_error": "SyntaxError",
+   "matches": false,
+   "normalized": "2fa",
+   "query": "2fa"
+  },
+  {
+   "completions": [],
+   "enabled": false,
+   "eval_error": "SyntaxError",
+   "matches": false,
+   "normalized": "10a",
+   "query": "10a"
+  },
+  {
+   "completions": [],
+   "enabled": false,
+   "eval_error": "TypeError",
+   "matches": false,
+   "normalized": "2-player",
+   "query": "2-player"
+  },
+  {
+   "completions": [],
+   "enabled": false,
+   "eval_error": "TypeError",
+   "matches": false,
+   "normalized": "wifi-s",
+   "query": "wifi-s"
+  },
+  {
+   "completions": [],
+   "enabled": false,
+   "eval_error": "TypeError",
+   "matches": false,
+   "normalized": "5*zz",
+   "query": "5*zz"
+  },
+  {
+   "completions": [],
+   "enabled": false,
+   "eval_error": "TypeError",
+   "matches": false,
+   "normalized": "5*sqx",
+   "query": "5*sqx"
+  },
+  {
+   "completions": [],
+   "enabled": false,
+   "eval_error": "TypeError",
+   "matches": false,
+   "normalized": "sq",
+   "query": "sq"
+  },
+  {
+   "completions": [],
+   "enabled": false,
+   "eval_error": "TypeError",
+   "matches": false,
+   "normalized": "co",
+   "query": "co"
+  },
+  {
+   "completions": [
+    [
+     "asin",
+     "5*asin("
+    ],
+    [
+     "asinh",
+     "5*asinh("
+    ],
+    [
+     "acos",
+     "5*acos("
+    ],
+    [
+     "acosh",
+     "5*acosh("
+    ]
+   ],
+   "enabled": false,
+   "eval_error": "SyntaxError",
+   "matches": true,
+   "normalized": "5*as",
+   "query": "5*as"
+  },
+  {
+   "completions": [],
+   "enabled": false,
+   "eval_error": "TypeError",
+   "matches": false,
+   "normalized": "5*qt",
+   "query": "5*qt"
+  },
+  {
+   "completions": [
+    [
+     "pi",
+     "5*pi"
+    ]
+   ],
+   "enabled": false,
+   "eval_error": "TypeError",
+   "matches": true,
+   "normalized": "5*p",
+   "query": "5*p"
+  },
+  {
+   "completions": [],
+   "enabled": true,
+   "eval": "15.707963267948966",
+   "matches": true,
+   "normalized": "5*pi",
+   "query": "5*pi"
+  },
+  {
+   "completions": [
+    [
+     "erf",
+     "5*erf("
+    ],
+    [
+     "erfc",
+     "5*erfc("
+    ],
+    [
+     "exp",
+     "5*exp("
+    ]
+   ],
+   "enabled": true,
+   "eval": "13.591409142295225",
+   "matches": true,
+   "normalized": "5*e",
+   "query": "5*e"
+  },
+  {
+   "completions": [
+    [
+     "sqrt",
+     "5 * sqrt("
+    ]
+   ],
+   "enabled": false,
+   "eval_error": "TypeError",
+   "matches": true,
+   "normalized": "5 * sq",
+   "query": "5 * sq"
+  },
+  {
+   "completions": [
+    [
+     "tan",
+     "sqrt(2)+tan("
+    ],
+    [
+     "tanh",
+     "sqrt(2)+tanh("
+    ]
+   ],
+   "enabled": false,
+   "eval_error": "TypeError",
+   "matches": true,
+   "normalized": "sqrt(2)+ta",
+   "query": "sqrt(2)+ta"
+  },
+  {
+   "completions": [],
+   "enabled": false,
+   "eval_error": "TypeError",
+   "matches": false,
+   "normalized": "Add/Remove",
+   "query": "Add/Remove"
+  },
+  {
+   "completions": [],
+   "enabled": false,
+   "eval_error": "TypeError",
+   "matches": false,
+   "normalized": "relative/path/to/file.ext",
+   "query": "relative/path/to/file.ext"
+  },
+  {
+   "completions": [],
+   "enabled": false,
+   "eval_error": "TypeError",
+   "matches": false,
+   "normalized": "asdf()",
+   "query": "asdf()"
+  },
+  {
+   "completions": [],
+   "enabled": false,
+   "eval_error": "TypeError",
+   "matches": false,
+   "normalized": "exp",
+   "query": "exp"
+  },
+  {
+   "completions": [],
+   "enabled": false,
+   "eval_error": "TypeError",
+   "matches": false,
+   "normalized": "cos",
+   "query": "cos"
+  },
+  {
+   "completions": [],
+   "enabled": false,
+   "eval_error": "TypeError",
+   "matches": false,
+   "normalized": "tan",
+   "query": "tan"
+  },
+  {
+   "completions": [],
+   "enabled": false,
+   "eval_error": "TypeError",
+   "matches": false,
+   "normalized": "pie",
+   "query": "pie"
+  },
+  {
+   "completions": [],
+   "enabled": false,
+   "eval_error": "TypeError",
+   "matches": false,
+   "normalized": "pi2",
+   "query": "pi2"
+  },
+  {
+   "completions": [],
+   "enabled": false,
+   "eval_error": "TypeError",
+   "matches": false,
+   "normalized": "cospitanagamma",
+   "query": "cospitanagamma"
+  },
+  {
+   "completions": [],
+   "enabled": false,
+   "eval_error": "SyntaxError",
+   "matches": false,
+   "normalized": "pi e",
+   "query": "pi e"
+  }
+ ],
+ "functions": [
+  "sqrt",
+  "exp",
+  "ln",
+  "log10",
+  "sin",
+  "cos",
+  "tan",
+  "asin",
+  "acos",
+  "atan",
+  "sinh",
+  "cosh",
+  "tanh",
+  "asinh",
+  "acosh",
+  "atanh",
+  "erf",
+  "erfc",
+  "gamma",
+  "lgamma",
+  "pi",
+  "e"
+ ],
+ "handled": {
+  "()*2": [
+   {
+    "actions": {},
+    "compact": false,
+    "description": "Invalid expression",
+    "highlightable": false,
+    "keyword": "",
+    "name": "Error!",
+    "searchable": false,
+    "wrap": false
+   }
+  ],
+  "-pi": [
+   {
+    "actions": {
+     "copy": {
+      "icon": "edit-copy",
+      "name": "Copy to clipboard"
+     }
+    },
+    "compact": false,
+    "description": "Enter to copy to the clipboard",
+    "highlightable": false,
+    "keyword": "",
+    "name": "-3.141592653589793",
+    "result": "-3.141592653589793",
+    "searchable": false,
+    "wrap": false
+   }
+  ],
+  "0x10": [
+   {
+    "actions": {
+     "copy": {
+      "icon": "edit-copy",
+      "name": "Copy to clipboard"
+     }
+    },
+    "compact": false,
+    "description": "Enter to copy to the clipboard",
+    "highlightable": false,
+    "keyword": "",
+    "name": "16",
+    "result": "16",
+    "searchable": false,
+    "wrap": false
+   }
+  ],
+  "1%0": [
+   {
+    "actions": {},
+    "compact": false,
+    "description": "Invalid expression",
+    "highlightable": false,
+    "keyword": "",
+    "name": "Error!",
+    "searchable": false,
+    "wrap": false
+   }
+  ],
+  "1/0": [
+   {
+    "actions": {},
+    "compact": false,
+    "description": "Invalid expression",
+    "highlightable": false,
+    "keyword": "",
+    "name": "Error!",
+    "searchable": false,
+    "wrap": false
+   }
+  ],
+  "2**100000": [
+   {
+    "actions": {},
+    "compact": false,
+    "description": "Invalid expression",
+    "highlightable": false,
+    "keyword": "",
+    "name": "Error!",
+    "searchable": false,
+    "wrap": false
+   }
+  ],
+  "2-2": [
+   {
+    "actions": {
+     "copy": {
+      "icon": "edit-copy",
+      "name": "Copy to clipboard"
+     }
+    },
+    "compact": false,
+    "description": "Enter to copy to the clipboard",
+    "highlightable": false,
+    "keyword": "",
+    "name": "0",
+    "result": "0",
+    "searchable": false,
+    "wrap": false
+   }
+  ],
+  "2pi": [
+   {
+    "actions": {},
+    "compact": false,
+    "description": "Invalid expression",
+    "highlightable": false,
+    "keyword": "",
+    "name": "Error!",
+    "searchable": false,
+    "wrap": false
+   }
+  ],
+  "3++": [
+   {
+    "actions": {},
+    "compact": false,
+    "description": "Invalid expression",
+    "highlightable": false,
+    "keyword": "",
+    "name": "Error!",
+    "searchable": false,
+    "wrap": false
+   }
+  ],
+  "3+2": [
+   {
+    "actions": {
+     "copy": {
+      "icon": "edit-copy",
+      "name": "Copy to clipboard"
+     }
+    },
+    "compact": false,
+    "description": "Enter to copy to the clipboard",
+    "highlightable": false,
+    "keyword": "",
+    "name": "5",
+    "result": "5",
+    "searchable": false,
+    "wrap": false
+   }
+  ],
+  "3+2*": [
+   {
+    "actions": {
+     "copy": {
+      "icon": "edit-copy",
+      "name": "Copy to clipboard"
+     }
+    },
+    "compact": false,
+    "description": "Enter to copy to the clipboard",
+    "highlightable": false,
+    "keyword": "",
+    "name": "5",
+    "result": "5",
+    "searchable": false,
+    "wrap": false
+   }
+  ],
+  "5%2": [
+   {
+    "actions": {
+     "copy": {
+      "icon": "edit-copy",
+      "name": "Copy to clipboard"
+     }
+    },
+    "compact": false,
+    "description": "Enter to copy to the clipboard",
+    "highlightable": false,
+    "keyword": "",
+    "name": "1",
+    "result": "1",
+    "searchable": false,
+    "wrap": false
+   }
+  ],
+  "5*e": [
+   {
+    "actions": {
+     "copy": {
+      "icon": "edit-copy",
+      "name": "Copy to clipboard"
+     }
+    },
+    "compact": false,
+    "description": "Enter to copy to the clipboard",
+    "highlightable": false,
+    "keyword": "",
+    "name": "13.591409142295225",
+    "result": "13.591409142295225",
+    "searchable": false,
+    "wrap": false
+   },
+   {
+    "actions": {
+     "complete": {
+      "icon": "go-next",
+      "name": "Complete expression"
+     }
+    },
+    "compact": false,
+    "completion": "5*erf(",
+    "description": "Error function",
+    "highlightable": false,
+    "keyword": "",
+    "name": "5*erf(",
+    "searchable": false,
+    "wrap": false
+   },
+   {
+    "actions": {
+     "complete": {
+      "icon": "go-next",
+      "name": "Complete expression"
+     }
+    },
+    "compact": false,
+    "completion": "5*erfc(",
+    "description": "Complementary error function",
+    "highlightable": false,
+    "keyword": "",
+    "name": "5*erfc(",
+    "searchable": false,
+    "wrap": false
+   },
+   {
+    "actions": {
+     "complete": {
+      "icon": "go-next",
+      "name": "Complete expression"
+     }
+    },
+    "compact": false,
+    "completion": "5*exp(",
+    "description": "Exponential (e to the power of x)",
+    "highlightable": false,
+    "keyword": "",
+    "name": "5*exp(",
+    "searchable": false,
+    "wrap": false
+   }
+  ],
+  "5*pi": [
+   {
+    "actions": {
+     "copy": {
+      "icon": "edit-copy",
+      "name": "Copy to clipboard"
+     }
+    },
+    "compact": false,
+    "description": "Enter to copy to the clipboard",
+    "highlightable": false,
+    "keyword": "",
+    "name": "15.707963267948966",
+    "result": "15.707963267948966",
+    "searchable": false,
+    "wrap": false
+   }
+  ],
+  "5*s": [
+   {
+    "actions": {
+     "complete": {
+      "icon": "go-next",
+      "name": "Complete expression"
+     }
+    },
+    "compact": false,
+    "completion": "5*sin(",
+    "description": "Sine (radians)",
+    "highlightable": false,
+    "keyword": "",
+    "name": "5*sin(",
+    "searchable": false,
+    "wrap": false
+   },
+   {
+    "actions": {
+     "complete": {
+      "icon": "go-next",
+      "name": "Complete expression"
+     }
+    },
+    "compact": false,
+    "completion": "5*sinh(",
+    "description": "Hyperbolic sine",
+    "highlightable": false,
+    "keyword": "",
+    "name": "5*sinh(",
+    "searchable": false,
+    "wrap": false
+   },
+   {
+    "actions": {
+     "complete": {
+      "icon": "go-next",
+      "name": "Complete expression"
+     }
+    },
+    "compact": false,
+    "completion": "5*sqrt(",
+    "description": "Square root",
+    "highlightable": false,
+    "keyword": "",
+    "name": "5*sqrt(",
+    "searchable": false,
+    "wrap": false
+   }
+  ],
+  "5*sq": [
+   {
+    "actions": {
+     "complete": {
+      "icon": "go-next",
+      "name": "Complete expression"
+     }
+    },
+    "compact": false,
+    "completion": "5*sqrt(",
+    "description": "Square root",
+    "highlightable": false,
+    "keyword": "",
+    "name": "5*sqrt(",
+    "searchable": false,
+    "wrap": false
+   }
+  ],
+  "5*sqrt(": [
+   {
+    "actions": {
+     "copy": {
+      "icon": "edit-copy",
+      "name": "Copy to clipboard"
+     }
+    },
+    "compact": false,
+    "description": "Enter to copy to the clipboard",
+    "highlightable": false,
+    "keyword": "",
+    "name": "5",
+    "result": "5",
+    "searchable": false,
+    "wrap": false
+   }
+  ],
+  "5*sqrt(2": [
+   {
+    "actions": {
+     "copy": {
+      "icon": "edit-copy",
+      "name": "Copy to clipboard"
+     }
+    },
+    "compact": false,
+    "description": "Enter to copy to the clipboard",
+    "highlightable": false,
+    "keyword": "",
+    "name": "7.071067811865475",
+    "result": "7.071067811865475",
+    "searchable": false,
+    "wrap": false
+   }
+  ],
+  "6 2": [
+   {
+    "actions": {},
+    "compact": false,
+    "description": "Invalid expression",
+    "highlightable": false,
+    "keyword": "",
+    "name": "Error!",
+    "searchable": false,
+    "wrap": false
+   }
+  ],
+  "a+b": [
+   {
+    "actions": {},
+    "compact": false,
+    "description": "Invalid expression",
+    "highlightable": false,
+    "keyword": "",
+    "name": "Error!",
+    "searchable": false,
+    "wrap": false
+   }
+  ],
+  "acos(2)": [
+   {
+    "actions": {},
+    "compact": false,
+    "description": "Invalid expression",
+    "highlightable": false,
+    "keyword": "",
+    "name": "Error!",
+    "searchable": false,
+    "wrap": false
+   }
+  ],
+  "gamma(-1)": [
+   {
+    "actions": {},
+    "compact": false,
+    "description": "Invalid expression",
+    "highlightable": false,
+    "keyword": "",
+    "name": "Error!",
+    "searchable": false,
+    "wrap": false
+   }
+  ],
+  "ln(0)": [
+   {
+    "actions": {},
+    "compact": false,
+    "description": "Invalid expression",
+    "highlightable": false,
+    "keyword": "",
+    "name": "Error!",
+    "searchable": false,
+    "wrap": false
+   }
+  ],
+  "pi": [
+   {
+    "actions": {
+     "copy": {
+      "icon": "edit-copy",
+      "name": "Copy to clipboard"
+     }
+    },
+    "compact": false,
+    "description": "Enter to copy to the clipboard",
+    "highlightable": false,
+    "keyword": "",
+    "name": "3.141592653589793",
+    "result": "3.141592653589793",
+    "searchable": false,
+    "wrap": false
+   }
+  ],
+  "sqrt()+1": [
+   {
+    "actions": {},
+    "compact": false,
+    "description": "Invalid expression",
+    "highlightable": false,
+    "keyword": "",
+    "name": "Error!",
+    "searchable": false,
+    "wrap": false
+   }
+  ],
+  "sqrt(-1)": [
+   {
+    "actions": {},
+    "compact": false,
+    "description": "Invalid expression",
+    "highlightable": false,
+    "keyword": "",
+    "name": "Error!",
+    "searchable": false,
+    "wrap": false
+   }
+  ]
+ }
+}

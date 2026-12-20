@@ -1,0 +1,1178 @@
+{
+  "columns": 80,
+  "version": "6.0.0-beta35",
+  "cases": [
+    {
+      "args": [],
+      "parsed": {
+        "verbose": false,
+        "input": "",
+        "path": "",
+        "query": null,
+        "with_debugger": false,
+        "command": "show"
+      }
+    },
+    {
+      "args": [
+        "-v"
+      ],
+      "parsed": {
+        "verbose": true,
+        "input": "",
+        "path": "",
+        "query": null,
+        "with_debugger": false,
+        "command": "show"
+      }
+    },
+    {
+      "args": [
+        "--verbose"
+      ],
+      "parsed": {
+        "verbose": true,
+        "input": "",
+        "path": "",
+        "query": null,
+        "with_debugger": false,
+        "command": "show"
+      }
+    },
+    {
+      "args": [
+        "-v",
+        "--verbose"
+      ],
+      "parsed": {
+        "verbose": true,
+        "input": "",
+        "path": "",
+        "query": null,
+        "with_debugger": false,
+        "command": "show"
+      }
+    },
+    {
+      "args": [
+        "show"
+      ],
+      "parsed": {
+        "verbose": false,
+        "input": "",
+        "path": "",
+        "query": null,
+        "with_debugger": false,
+        "command": "show"
+      }
+    },
+    {
+      "args": [
+        "show",
+        "foo"
+      ],
+      "parsed": {
+        "verbose": false,
+        "input": "",
+        "path": "",
+        "query": "foo",
+        "with_debugger": false,
+        "command": "show"
+      }
+    },
+    {
+      "args": [
+        "show",
+        "foo bar"
+      ],
+      "parsed": {
+        "verbose": false,
+        "input": "",
+        "path": "",
+        "query": "foo bar",
+        "with_debugger": false,
+        "command": "show"
+      }
+    },
+    {
+      "args": [
+        "show",
+        "-"
+      ],
+      "parsed": {
+        "verbose": false,
+        "input": "",
+        "path": "",
+        "query": "-",
+        "with_debugger": false,
+        "command": "show"
+      }
+    },
+    {
+      "args": [
+        "show",
+        "-1"
+      ],
+      "parsed": {
+        "verbose": false,
+        "input": "",
+        "path": "",
+        "query": "-1",
+        "with_debugger": false,
+        "command": "show"
+      }
+    },
+    {
+      "args": [
+        "show",
+        "--verbose"
+      ],
+      "parsed": {
+        "verbose": true,
+        "input": "",
+        "path": "",
+        "query": null,
+        "with_debugger": false,
+        "command": "show"
+      }
+    },
+    {
+      "args": [
+        "show",
+        "-v"
+      ],
+      "parsed": {
+        "verbose": true,
+        "input": "",
+        "path": "",
+        "query": null,
+        "with_debugger": false,
+        "command": "show"
+      }
+    },
+    {
+      "args": [
+        "--verbose",
+        "show"
+      ],
+      "parsed": {
+        "verbose": true,
+        "input": "",
+        "path": "",
+        "query": null,
+        "with_debugger": false,
+        "command": "show"
+      }
+    },
+    {
+      "args": [
+        "show",
+        "-v",
+        "foo"
+      ],
+      "parsed": {
+        "verbose": true,
+        "input": "",
+        "path": "",
+        "query": "foo",
+        "with_debugger": false,
+        "command": "show"
+      }
+    },
+    {
+      "args": [
+        "show",
+        "foo",
+        "-v"
+      ],
+      "parsed": {
+        "verbose": true,
+        "input": "",
+        "path": "",
+        "query": "foo",
+        "with_debugger": false,
+        "command": "show"
+      }
+    },
+    {
+      "args": [
+        "show",
+        "--",
+        "-x"
+      ],
+      "parsed": {
+        "verbose": false,
+        "input": "",
+        "path": "",
+        "query": "-x",
+        "with_debugger": false,
+        "command": "show"
+      }
+    },
+    {
+      "args": [
+        "show",
+        "--",
+        "--verbose"
+      ],
+      "parsed": {
+        "verbose": false,
+        "input": "",
+        "path": "",
+        "query": "--verbose",
+        "with_debugger": false,
+        "command": "show"
+      }
+    },
+    {
+      "args": [
+        "show",
+        "--"
+      ],
+      "parsed": {
+        "verbose": false,
+        "input": "",
+        "path": "",
+        "query": null,
+        "with_debugger": false,
+        "command": "show"
+      }
+    },
+    {
+      "args": [
+        "show",
+        "--",
+        "a",
+        "b"
+      ],
+      "exit": 2,
+      "stdout": "",
+      "stderr": "usage: ulauncher [COMMAND] [OPTIONS]\nulauncher: error: unrecognized arguments: b\n"
+    },
+    {
+      "args": [
+        "show",
+        "a",
+        "--",
+        "b"
+      ],
+      "exit": 2,
+      "stdout": "",
+      "stderr": "usage: ulauncher [COMMAND] [OPTIONS]\nulauncher: error: unrecognized arguments: b\n"
+    },
+    {
+      "args": [
+        "show",
+        "foo",
+        "bar"
+      ],
+      "exit": 2,
+      "stdout": "",
+      "stderr": "usage: ulauncher [COMMAND] [OPTIONS]\nulauncher: error: unrecognized arguments: bar\n"
+    },
+    {
+      "args": [
+        "show",
+        "-h"
+      ],
+      "exit": 0,
+      "stdout": "usage: ulauncher show [-h] [query]\n\nShow the Ulauncher window\n\npositional arguments:\n  query       Optional query to populate\n\nOptions:\n  -h, --help  show this help message and exit\n",
+      "stderr": ""
+    },
+    {
+      "args": [
+        "show",
+        "--help"
+      ],
+      "exit": 0,
+      "stdout": "usage: ulauncher show [-h] [query]\n\nShow the Ulauncher window\n\npositional arguments:\n  query       Optional query to populate\n\nOptions:\n  -h, --help  show this help message and exit\n",
+      "stderr": ""
+    },
+    {
+      "args": [
+        "show",
+        "--hel"
+      ],
+      "exit": 0,
+      "stdout": "usage: ulauncher show [-h] [query]\n\nShow the Ulauncher window\n\npositional arguments:\n  query       Optional query to populate\n\nOptions:\n  -h, --help  show this help message and exit\n",
+      "stderr": ""
+    },
+    {
+      "args": [
+        "show",
+        "--verb"
+      ],
+      "parsed": {
+        "verbose": true,
+        "input": "",
+        "path": "",
+        "query": null,
+        "with_debugger": false,
+        "command": "show"
+      }
+    },
+    {
+      "args": [
+        "show",
+        "--v"
+      ],
+      "parsed": {
+        "verbose": true,
+        "input": "",
+        "path": "",
+        "query": null,
+        "with_debugger": false,
+        "command": "show"
+      }
+    },
+    {
+      "args": [
+        "show",
+        "-x"
+      ],
+      "exit": 2,
+      "stdout": "",
+      "stderr": "usage: ulauncher [COMMAND] [OPTIONS]\nulauncher: error: unrecognized arguments: -x\n"
+    },
+    {
+      "args": [
+        "show",
+        "--bogus"
+      ],
+      "exit": 2,
+      "stdout": "",
+      "stderr": "usage: ulauncher [COMMAND] [OPTIONS]\nulauncher: error: unrecognized arguments: --bogus\n"
+    },
+    {
+      "args": [
+        "show",
+        "--bogus",
+        "--help"
+      ],
+      "exit": 0,
+      "stdout": "usage: ulauncher show [-h] [query]\n\nShow the Ulauncher window\n\npositional arguments:\n  query       Optional query to populate\n\nOptions:\n  -h, --help  show this help message and exit\n",
+      "stderr": ""
+    },
+    {
+      "args": [
+        "show",
+        "--version"
+      ],
+      "exit": 2,
+      "stdout": "",
+      "stderr": "usage: ulauncher [COMMAND] [OPTIONS]\nulauncher: error: unrecognized arguments: --version\n"
+    },
+    {
+      "args": [
+        "show",
+        "--with-debugger=true",
+        "x"
+      ],
+      "exit": 2,
+      "stdout": "",
+      "stderr": "usage: ulauncher [COMMAND] [OPTIONS]\nulauncher: error: unrecognized arguments: --with-debugger=true\n"
+    },
+    {
+      "args": [
+        "show",
+        "-v=true"
+      ],
+      "exit": 2,
+      "stdout": "",
+      "stderr": "usage: ulauncher show [-h] [query]\nulauncher show: error: argument -v/--verbose: ignored explicit argument 'true'\n"
+    },
+    {
+      "args": [
+        "show",
+        "-vtrue"
+      ],
+      "exit": 2,
+      "stdout": "",
+      "stderr": "usage: ulauncher [COMMAND] [OPTIONS]\nulauncher: error: unrecognized arguments: -true\n"
+    },
+    {
+      "args": [
+        "show",
+        "--verb=x"
+      ],
+      "exit": 2,
+      "stdout": "",
+      "stderr": "usage: ulauncher show [-h] [query]\nulauncher show: error: argument -v/--verbose: ignored explicit argument 'x'\n"
+    },
+    {
+      "args": [
+        "show",
+        "-h",
+        "foo"
+      ],
+      "exit": 0,
+      "stdout": "usage: ulauncher show [-h] [query]\n\nShow the Ulauncher window\n\npositional arguments:\n  query       Optional query to populate\n\nOptions:\n  -h, --help  show this help message and exit\n",
+      "stderr": ""
+    },
+    {
+      "args": [
+        "toggle"
+      ],
+      "parsed": {
+        "verbose": false,
+        "input": "",
+        "path": "",
+        "query": null,
+        "with_debugger": false,
+        "command": "toggle"
+      }
+    },
+    {
+      "args": [
+        "toggle",
+        "extra"
+      ],
+      "exit": 2,
+      "stdout": "",
+      "stderr": "usage: ulauncher [COMMAND] [OPTIONS]\nulauncher: error: unrecognized arguments: extra\n"
+    },
+    {
+      "args": [
+        "toggle",
+        "--verbose"
+      ],
+      "parsed": {
+        "verbose": true,
+        "input": "",
+        "path": "",
+        "query": null,
+        "with_debugger": false,
+        "command": "toggle"
+      }
+    },
+    {
+      "args": [
+        "start"
+      ],
+      "parsed": {
+        "verbose": false,
+        "input": "",
+        "path": "",
+        "query": null,
+        "with_debugger": false,
+        "command": "start"
+      }
+    },
+    {
+      "args": [
+        "start",
+        "-vh"
+      ],
+      "exit": 0,
+      "stdout": "usage: ulauncher start [-h] [-v]\n\nStart the Ulauncher background process\n\nOptions:\n  -h, --help     show this help message and exit\n  -v, --verbose  Use verbose logging\n",
+      "stderr": ""
+    },
+    {
+      "args": [
+        "start",
+        "-hv"
+      ],
+      "exit": 0,
+      "stdout": "usage: ulauncher start [-h] [-v]\n\nStart the Ulauncher background process\n\nOptions:\n  -h, --help     show this help message and exit\n  -v, --verbose  Use verbose logging\n",
+      "stderr": ""
+    },
+    {
+      "args": [
+        "start",
+        "-vx"
+      ],
+      "exit": 2,
+      "stdout": "",
+      "stderr": "usage: ulauncher [COMMAND] [OPTIONS]\nulauncher: error: unrecognized arguments: -x\n"
+    },
+    {
+      "args": [
+        "start",
+        "--version"
+      ],
+      "exit": 2,
+      "stdout": "",
+      "stderr": "usage: ulauncher [COMMAND] [OPTIONS]\nulauncher: error: unrecognized arguments: --version\n"
+    },
+    {
+      "args": [
+        "extensions"
+      ],
+      "parsed": {
+        "verbose": false,
+        "input": "",
+        "path": "",
+        "query": null,
+        "with_debugger": false,
+        "command": "extensions"
+      }
+    },
+    {
+      "args": [
+        "e"
+      ],
+      "parsed": {
+        "verbose": false,
+        "input": "",
+        "path": "",
+        "query": null,
+        "with_debugger": false,
+        "command": "extensions"
+      }
+    },
+    {
+      "args": [
+        "extensions",
+        "--bogus"
+      ],
+      "exit": 2,
+      "stdout": "",
+      "stderr": "usage: ulauncher [COMMAND] [OPTIONS]\nulauncher: error: unrecognized arguments: --bogus\n"
+    },
+    {
+      "args": [
+        "themes"
+      ],
+      "parsed": {
+        "verbose": false,
+        "input": "",
+        "path": "",
+        "query": null,
+        "with_debugger": false,
+        "command": "themes"
+      }
+    },
+    {
+      "args": [
+        "t"
+      ],
+      "parsed": {
+        "verbose": false,
+        "input": "",
+        "path": "",
+        "query": null,
+        "with_debugger": false,
+        "command": "themes"
+      }
+    },
+    {
+      "args": [
+        "install",
+        "git://example"
+      ],
+      "parsed": {
+        "verbose": false,
+        "input": "git://example",
+        "path": "",
+        "query": null,
+        "with_debugger": false,
+        "command": "install"
+      }
+    },
+    {
+      "args": [
+        "install"
+      ],
+      "exit": 2,
+      "stdout": "",
+      "stderr": "usage: ulauncher install [-h] [-v] input\nulauncher install: error: the following arguments are required: input\n"
+    },
+    {
+      "args": [
+        "install",
+        "--verbose"
+      ],
+      "exit": 2,
+      "stdout": "",
+      "stderr": "usage: ulauncher install [-h] [-v] input\nulauncher install: error: the following arguments are required: input\n"
+    },
+    {
+      "args": [
+        "install",
+        "a",
+        "b"
+      ],
+      "exit": 2,
+      "stdout": "",
+      "stderr": "usage: ulauncher [COMMAND] [OPTIONS]\nulauncher: error: unrecognized arguments: b\n"
+    },
+    {
+      "args": [
+        "install",
+        "-1"
+      ],
+      "parsed": {
+        "verbose": false,
+        "input": "-1",
+        "path": "",
+        "query": null,
+        "with_debugger": false,
+        "command": "install"
+      }
+    },
+    {
+      "args": [
+        "install",
+        "--",
+        "-1"
+      ],
+      "parsed": {
+        "verbose": false,
+        "input": "-1",
+        "path": "",
+        "query": null,
+        "with_debugger": false,
+        "command": "install"
+      }
+    },
+    {
+      "args": [
+        "install",
+        "a",
+        "--",
+        "b"
+      ],
+      "exit": 2,
+      "stdout": "",
+      "stderr": "usage: ulauncher [COMMAND] [OPTIONS]\nulauncher: error: unrecognized arguments: b\n"
+    },
+    {
+      "args": [
+        "install",
+        "--",
+        "--x"
+      ],
+      "parsed": {
+        "verbose": false,
+        "input": "--x",
+        "path": "",
+        "query": null,
+        "with_debugger": false,
+        "command": "install"
+      }
+    },
+    {
+      "args": [
+        "i",
+        "git://example"
+      ],
+      "parsed": {
+        "verbose": false,
+        "input": "git://example",
+        "path": "",
+        "query": null,
+        "with_debugger": false,
+        "command": "install"
+      }
+    },
+    {
+      "args": [
+        "uninstall",
+        "ext-id"
+      ],
+      "parsed": {
+        "verbose": false,
+        "input": "ext-id",
+        "path": "",
+        "query": null,
+        "with_debugger": false,
+        "command": "uninstall"
+      }
+    },
+    {
+      "args": [
+        "rm",
+        "ext-id"
+      ],
+      "parsed": {
+        "verbose": false,
+        "input": "ext-id",
+        "path": "",
+        "query": null,
+        "with_debugger": false,
+        "command": "uninstall"
+      }
+    },
+    {
+      "args": [
+        "uninstall"
+      ],
+      "exit": 2,
+      "stdout": "",
+      "stderr": "usage: ulauncher uninstall [-h] [-v] input\nulauncher uninstall: error: the following arguments are required: input\n"
+    },
+    {
+      "args": [
+        "upgrade"
+      ],
+      "parsed": {
+        "verbose": false,
+        "input": "",
+        "path": "",
+        "query": null,
+        "with_debugger": false,
+        "command": "upgrade"
+      }
+    },
+    {
+      "args": [
+        "upgrade",
+        "ext-id"
+      ],
+      "parsed": {
+        "verbose": false,
+        "input": "ext-id",
+        "path": "",
+        "query": null,
+        "with_debugger": false,
+        "command": "upgrade"
+      }
+    },
+    {
+      "args": [
+        "up",
+        "ext-id"
+      ],
+      "parsed": {
+        "verbose": false,
+        "input": "ext-id",
+        "path": "",
+        "query": null,
+        "with_debugger": false,
+        "command": "upgrade"
+      }
+    },
+    {
+      "args": [
+        "upgrade",
+        "-1"
+      ],
+      "parsed": {
+        "verbose": false,
+        "input": "-1",
+        "path": "",
+        "query": null,
+        "with_debugger": false,
+        "command": "upgrade"
+      }
+    },
+    {
+      "args": [
+        "upgrade",
+        "--"
+      ],
+      "parsed": {
+        "verbose": false,
+        "input": "",
+        "path": "",
+        "query": null,
+        "with_debugger": false,
+        "command": "upgrade"
+      }
+    },
+    {
+      "args": [
+        "upgrade",
+        "--x"
+      ],
+      "exit": 2,
+      "stdout": "",
+      "stderr": "usage: ulauncher [COMMAND] [OPTIONS]\nulauncher: error: unrecognized arguments: --x\n"
+    },
+    {
+      "args": [
+        "preview",
+        "/tmp/demo"
+      ],
+      "parsed": {
+        "verbose": false,
+        "input": "",
+        "path": "/tmp/demo",
+        "query": null,
+        "with_debugger": false,
+        "command": "preview"
+      }
+    },
+    {
+      "args": [
+        "preview",
+        "--with-debugger",
+        "/tmp/demo"
+      ],
+      "parsed": {
+        "verbose": false,
+        "input": "",
+        "path": "/tmp/demo",
+        "query": null,
+        "with_debugger": true,
+        "command": "preview"
+      }
+    },
+    {
+      "args": [
+        "preview"
+      ],
+      "exit": 2,
+      "stdout": "",
+      "stderr": "usage: ulauncher preview [-h] [--with-debugger] [-v] path\nulauncher preview: error: the following arguments are required: path\n"
+    },
+    {
+      "args": [
+        "preview",
+        "--with",
+        "/tmp"
+      ],
+      "parsed": {
+        "verbose": false,
+        "input": "",
+        "path": "/tmp",
+        "query": null,
+        "with_debugger": true,
+        "command": "preview"
+      }
+    },
+    {
+      "args": [
+        "preview",
+        "--wi=/tmp"
+      ],
+      "exit": 2,
+      "stdout": "",
+      "stderr": "usage: ulauncher preview [-h] [--with-debugger] [-v] path\nulauncher preview: error: argument --with-debugger: ignored explicit argument '/tmp'\n"
+    },
+    {
+      "args": [
+        "preview",
+        "--with-debugger=x",
+        "/tmp"
+      ],
+      "exit": 2,
+      "stdout": "",
+      "stderr": "usage: ulauncher preview [-h] [--with-debugger] [-v] path\nulauncher preview: error: argument --with-debugger: ignored explicit argument 'x'\n"
+    },
+    {
+      "args": [
+        "pr",
+        "/tmp/demo"
+      ],
+      "parsed": {
+        "verbose": false,
+        "input": "",
+        "path": "/tmp/demo",
+        "query": null,
+        "with_debugger": false,
+        "command": "preview"
+      }
+    },
+    {
+      "args": [
+        "--verbose"
+      ],
+      "parsed": {
+        "verbose": true,
+        "input": "",
+        "path": "",
+        "query": null,
+        "with_debugger": false,
+        "command": "show"
+      }
+    },
+    {
+      "args": [
+        "--verbose",
+        "start"
+      ],
+      "parsed": {
+        "verbose": true,
+        "input": "",
+        "path": "",
+        "query": null,
+        "with_debugger": false,
+        "command": "start"
+      }
+    },
+    {
+      "args": [
+        "--verbose",
+        "install",
+        "git://example"
+      ],
+      "parsed": {
+        "verbose": true,
+        "input": "git://example",
+        "path": "",
+        "query": null,
+        "with_debugger": false,
+        "command": "install"
+      }
+    },
+    {
+      "args": [
+        "-v",
+        "extensions"
+      ],
+      "parsed": {
+        "verbose": true,
+        "input": "",
+        "path": "",
+        "query": null,
+        "with_debugger": false,
+        "command": "extensions"
+      }
+    },
+    {
+      "args": [
+        "-v",
+        "--",
+        "show"
+      ],
+      "parsed": {
+        "verbose": true,
+        "input": "",
+        "path": "",
+        "query": null,
+        "with_debugger": false,
+        "command": "show"
+      }
+    },
+    {
+      "args": [
+        "--"
+      ],
+      "exit": 2,
+      "stdout": "",
+      "stderr": "usage: ulauncher [COMMAND] [OPTIONS]\nulauncher: error: unrecognized arguments: --\n"
+    },
+    {
+      "args": [
+        "--",
+        "show"
+      ],
+      "parsed": {
+        "verbose": false,
+        "input": "",
+        "path": "",
+        "query": null,
+        "with_debugger": false,
+        "command": "show"
+      }
+    },
+    {
+      "args": [
+        "--",
+        "bogus"
+      ],
+      "exit": 2,
+      "stdout": "",
+      "stderr": "usage: ulauncher [COMMAND] [OPTIONS]\nulauncher: error: argument command: invalid choice: 'bogus' (choose from 'start', 'show', 'toggle', 'extensions', 'e', 'themes', 't', 'install', 'i', 'uninstall', 'rm', 'upgrade', 'up', 'preview', 'pr')\n"
+    },
+    {
+      "args": [
+        "--",
+        "-h"
+      ],
+      "exit": 2,
+      "stdout": "",
+      "stderr": "usage: ulauncher [COMMAND] [OPTIONS]\nulauncher: error: argument command: invalid choice: '-h' (choose from 'start', 'show', 'toggle', 'extensions', 'e', 'themes', 't', 'install', 'i', 'uninstall', 'rm', 'upgrade', 'up', 'preview', 'pr')\n"
+    },
+    {
+      "args": [
+        "--",
+        "--version"
+      ],
+      "exit": 2,
+      "stdout": "",
+      "stderr": "usage: ulauncher [COMMAND] [OPTIONS]\nulauncher: error: argument command: invalid choice: '--version' (choose from 'start', 'show', 'toggle', 'extensions', 'e', 'themes', 't', 'install', 'i', 'uninstall', 'rm', 'upgrade', 'up', 'preview', 'pr')\n"
+    },
+    {
+      "args": [
+        "--bogus"
+      ],
+      "exit": 2,
+      "stdout": "",
+      "stderr": "usage: ulauncher [COMMAND] [OPTIONS]\nulauncher: error: unrecognized arguments: --bogus\n"
+    },
+    {
+      "args": [
+        "--bogus",
+        "show"
+      ],
+      "exit": 2,
+      "stdout": "",
+      "stderr": "usage: ulauncher [COMMAND] [OPTIONS]\nulauncher: error: unrecognized arguments: --bogus\n"
+    },
+    {
+      "args": [
+        "--version"
+      ],
+      "exit": 0,
+      "stdout": "Ulauncher 6.0.0-beta35\n",
+      "stderr": ""
+    },
+    {
+      "args": [
+        "--vers"
+      ],
+      "exit": 0,
+      "stdout": "Ulauncher 6.0.0-beta35\n",
+      "stderr": ""
+    },
+    {
+      "args": [
+        "--h"
+      ],
+      "exit": 0,
+      "stdout": "Usage: ulauncher [COMMAND] [OPTIONS]\n\nUlauncher is a GTK application launcher with support for extensions, shortcuts\n(scripts), calculator, file browser and custom themes.\n\nApp commands:\n  start           Start the Ulauncher background process\n  show            Show the Ulauncher window (default command)\n  toggle          Toggle the Ulauncher window\n  --version       Show version\n  -h, --help      Show help\n\nExtension & theme commands:\n  extensions (e)  List installed extensions\n  themes (t)      List installed themes\n  install (i)     Install an extension or a theme from URL\n  uninstall (rm)  Uninstall an extension or a theme\n  upgrade (up)    Upgrade extensions and themes\n  preview (pr)    Preview extension\n",
+      "stderr": ""
+    },
+    {
+      "args": [
+        "--he"
+      ],
+      "exit": 0,
+      "stdout": "Usage: ulauncher [COMMAND] [OPTIONS]\n\nUlauncher is a GTK application launcher with support for extensions, shortcuts\n(scripts), calculator, file browser and custom themes.\n\nApp commands:\n  start           Start the Ulauncher background process\n  show            Show the Ulauncher window (default command)\n  toggle          Toggle the Ulauncher window\n  --version       Show version\n  -h, --help      Show help\n\nExtension & theme commands:\n  extensions (e)  List installed extensions\n  themes (t)      List installed themes\n  install (i)     Install an extension or a theme from URL\n  uninstall (rm)  Uninstall an extension or a theme\n  upgrade (up)    Upgrade extensions and themes\n  preview (pr)    Preview extension\n",
+      "stderr": ""
+    },
+    {
+      "args": [
+        "--help"
+      ],
+      "exit": 0,
+      "stdout": "Usage: ulauncher [COMMAND] [OPTIONS]\n\nUlauncher is a GTK application launcher with support for extensions, shortcuts\n(scripts), calculator, file browser and custom themes.\n\nApp commands:\n  start           Start the Ulauncher background process\n  show            Show the Ulauncher window (default command)\n  toggle          Toggle the Ulauncher window\n  --version       Show version\n  -h, --help      Show help\n\nExtension & theme commands:\n  extensions (e)  List installed extensions\n  themes (t)      List installed themes\n  install (i)     Install an extension or a theme from URL\n  uninstall (rm)  Uninstall an extension or a theme\n  upgrade (up)    Upgrade extensions and themes\n  preview (pr)    Preview extension\n",
+      "stderr": ""
+    },
+    {
+      "args": [
+        "-h"
+      ],
+      "exit": 0,
+      "stdout": "Usage: ulauncher [COMMAND] [OPTIONS]\n\nUlauncher is a GTK application launcher with support for extensions, shortcuts\n(scripts), calculator, file browser and custom themes.\n\nApp commands:\n  start           Start the Ulauncher background process\n  show            Show the Ulauncher window (default command)\n  toggle          Toggle the Ulauncher window\n  --version       Show version\n  -h, --help      Show help\n\nExtension & theme commands:\n  extensions (e)  List installed extensions\n  themes (t)      List installed themes\n  install (i)     Install an extension or a theme from URL\n  uninstall (rm)  Uninstall an extension or a theme\n  upgrade (up)    Upgrade extensions and themes\n  preview (pr)    Preview extension\n",
+      "stderr": ""
+    },
+    {
+      "args": [
+        "--version",
+        "--help"
+      ],
+      "exit": 0,
+      "stdout": "Ulauncher 6.0.0-beta35\n",
+      "stderr": ""
+    },
+    {
+      "args": [
+        "-h",
+        "--version"
+      ],
+      "exit": 0,
+      "stdout": "Usage: ulauncher [COMMAND] [OPTIONS]\n\nUlauncher is a GTK application launcher with support for extensions, shortcuts\n(scripts), calculator, file browser and custom themes.\n\nApp commands:\n  start           Start the Ulauncher background process\n  show            Show the Ulauncher window (default command)\n  toggle          Toggle the Ulauncher window\n  --version       Show version\n  -h, --help      Show help\n\nExtension & theme commands:\n  extensions (e)  List installed extensions\n  themes (t)      List installed themes\n  install (i)     Install an extension or a theme from URL\n  uninstall (rm)  Uninstall an extension or a theme\n  upgrade (up)    Upgrade extensions and themes\n  preview (pr)    Preview extension\n",
+      "stderr": ""
+    },
+    {
+      "args": [
+        "-hv"
+      ],
+      "exit": 0,
+      "stdout": "Usage: ulauncher [COMMAND] [OPTIONS]\n\nUlauncher is a GTK application launcher with support for extensions, shortcuts\n(scripts), calculator, file browser and custom themes.\n\nApp commands:\n  start           Start the Ulauncher background process\n  show            Show the Ulauncher window (default command)\n  toggle          Toggle the Ulauncher window\n  --version       Show version\n  -h, --help      Show help\n\nExtension & theme commands:\n  extensions (e)  List installed extensions\n  themes (t)      List installed themes\n  install (i)     Install an extension or a theme from URL\n  uninstall (rm)  Uninstall an extension or a theme\n  upgrade (up)    Upgrade extensions and themes\n  preview (pr)    Preview extension\n",
+      "stderr": ""
+    },
+    {
+      "args": [
+        "-vh"
+      ],
+      "exit": 2,
+      "stdout": "",
+      "stderr": "usage: ulauncher [COMMAND] [OPTIONS]\nulauncher: error: unrecognized arguments: -vh\n"
+    },
+    {
+      "args": [
+        "--=x"
+      ],
+      "exit": 2,
+      "stdout": "",
+      "stderr": "usage: ulauncher [COMMAND] [OPTIONS]\nulauncher: error: ambiguous option: --=x could match --version, --help\n"
+    },
+    {
+      "args": [
+        "--version=x"
+      ],
+      "exit": 2,
+      "stdout": "",
+      "stderr": "usage: ulauncher [COMMAND] [OPTIONS]\nulauncher: error: argument --version: ignored explicit argument 'x'\n"
+    },
+    {
+      "args": [
+        "--help=x"
+      ],
+      "exit": 2,
+      "stdout": "",
+      "stderr": "usage: ulauncher [COMMAND] [OPTIONS]\nulauncher: error: argument -h/--help: ignored explicit argument 'x'\n"
+    },
+    {
+      "args": [
+        "-v",
+        "--help"
+      ],
+      "exit": 0,
+      "stdout": "Usage: ulauncher [COMMAND] [OPTIONS]\n\nUlauncher is a GTK application launcher with support for extensions, shortcuts\n(scripts), calculator, file browser and custom themes.\n\nApp commands:\n  start           Start the Ulauncher background process\n  show            Show the Ulauncher window (default command)\n  toggle          Toggle the Ulauncher window\n  --version       Show version\n  -h, --help      Show help\n\nExtension & theme commands:\n  extensions (e)  List installed extensions\n  themes (t)      List installed themes\n  install (i)     Install an extension or a theme from URL\n  uninstall (rm)  Uninstall an extension or a theme\n  upgrade (up)    Upgrade extensions and themes\n  preview (pr)    Preview extension\n",
+      "stderr": ""
+    },
+    {
+      "args": [
+        "bogus"
+      ],
+      "exit": 2,
+      "stdout": "",
+      "stderr": "usage: ulauncher [COMMAND] [OPTIONS]\nulauncher: error: argument command: invalid choice: 'bogus' (choose from 'start', 'show', 'toggle', 'extensions', 'e', 'themes', 't', 'install', 'i', 'uninstall', 'rm', 'upgrade', 'up', 'preview', 'pr')\n"
+    },
+    {
+      "args": [
+        "sh"
+      ],
+      "exit": 2,
+      "stdout": "",
+      "stderr": "usage: ulauncher [COMMAND] [OPTIONS]\nulauncher: error: argument command: invalid choice: 'sh' (choose from 'start', 'show', 'toggle', 'extensions', 'e', 'themes', 't', 'install', 'i', 'uninstall', 'rm', 'upgrade', 'up', 'preview', 'pr')\n"
+    },
+    {
+      "args": [
+        "s"
+      ],
+      "exit": 2,
+      "stdout": "",
+      "stderr": "usage: ulauncher [COMMAND] [OPTIONS]\nulauncher: error: argument command: invalid choice: 's' (choose from 'start', 'show', 'toggle', 'extensions', 'e', 'themes', 't', 'install', 'i', 'uninstall', 'rm', 'upgrade', 'up', 'preview', 'pr')\n"
+    },
+    {
+      "args": [
+        "starp"
+      ],
+      "exit": 2,
+      "stdout": "",
+      "stderr": "usage: ulauncher [COMMAND] [OPTIONS]\nulauncher: error: argument command: invalid choice: 'starp' (choose from 'start', 'show', 'toggle', 'extensions', 'e', 'themes', 't', 'install', 'i', 'uninstall', 'rm', 'upgrade', 'up', 'preview', 'pr')\n"
+    },
+    {
+      "args": [
+        "showw"
+      ],
+      "exit": 2,
+      "stdout": "",
+      "stderr": "usage: ulauncher [COMMAND] [OPTIONS]\nulauncher: error: argument command: invalid choice: 'showw' (choose from 'start', 'show', 'toggle', 'extensions', 'e', 'themes', 't', 'install', 'i', 'uninstall', 'rm', 'upgrade', 'up', 'preview', 'pr')\n"
+    }
+  ],
+  "help": {
+    "": "Usage: ulauncher [COMMAND] [OPTIONS]\n\nUlauncher is a GTK application launcher with support for extensions, shortcuts\n(scripts), calculator, file browser and custom themes.\n\nApp commands:\n  start           Start the Ulauncher background process\n  show            Show the Ulauncher window (default command)\n  toggle          Toggle the Ulauncher window\n  --version       Show version\n  -h, --help      Show help\n\nExtension & theme commands:\n  extensions (e)  List installed extensions\n  themes (t)      List installed themes\n  install (i)     Install an extension or a theme from URL\n  uninstall (rm)  Uninstall an extension or a theme\n  upgrade (up)    Upgrade extensions and themes\n  preview (pr)    Preview extension\n",
+    "start": "usage: ulauncher start [-h] [-v]\n\nStart the Ulauncher background process\n\nOptions:\n  -h, --help     show this help message and exit\n  -v, --verbose  Use verbose logging\n",
+    "show": "usage: ulauncher show [-h] [query]\n\nShow the Ulauncher window\n\npositional arguments:\n  query       Optional query to populate\n\nOptions:\n  -h, --help  show this help message and exit\n",
+    "toggle": "usage: ulauncher toggle [-h]\n\nToggle the Ulauncher window\n\nOptions:\n  -h, --help  show this help message and exit\n",
+    "extensions": "usage: ulauncher extensions [-h] [-v]\n\nList all installed extensions with their status and information\n\nOptions:\n  -h, --help     show this help message and exit\n  -v, --verbose  Use verbose logging\n",
+    "themes": "usage: ulauncher themes [-h] [-v]\n\nList themes installed with the install command. Legacy and system themes are\nnot listed\n\nOptions:\n  -h, --help     show this help message and exit\n  -v, --verbose  Use verbose logging\n",
+    "install": "usage: ulauncher install [-h] [-v] input\n\nInstall an extension or a theme from a Git URL or local path\n\npositional arguments:\n  input          Git URL or path of the extension or theme to install\n\nOptions:\n  -h, --help     show this help message and exit\n  -v, --verbose  Use verbose logging\n",
+    "uninstall": "usage: ulauncher uninstall [-h] [-v] input\n\nRemove an installed extension or theme by ID or URL\n\npositional arguments:\n  input          Extension or theme ID or URL to uninstall\n\nOptions:\n  -h, --help     show this help message and exit\n  -v, --verbose  Use verbose logging\n",
+    "upgrade": "usage: ulauncher upgrade [-h] [-v] [input]\n\nUpgrade one or all installed extensions and themes to their latest versions\n\npositional arguments:\n  input          Optional extension or theme ID or URL to upgrade (upgrades\n                 all if not specified)\n\nOptions:\n  -h, --help     show this help message and exit\n  -v, --verbose  Use verbose logging\n",
+    "preview": "usage: ulauncher preview [-h] [--with-debugger] [-v] path\n\nStarts extension from a local path for development and debugging purposes\n\npositional arguments:\n  path             Path to the extension source directory\n\nOptions:\n  -h, --help       show this help message and exit\n  --with-debugger  Start the extension with remote Python debugger enabled\n  -v, --verbose    Use verbose logging\n"
+  },
+  "usage": {
+    "": "usage: ulauncher [COMMAND] [OPTIONS]\n",
+    "show": "usage: ulauncher show [-h] [query]\n",
+    "preview": "usage: ulauncher preview [-h] [--with-debugger] [-v] path\n",
+    "install": "usage: ulauncher install [-h] [-v] input\n"
+  }
+}

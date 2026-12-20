@@ -1,0 +1,868 @@
+{
+ "atimes": {
+  ".hidden.txt": 1655837500,
+  "alpha.txt": 1655837759,
+  "bravo.txt": 1655839002,
+  "charlie.txt": 1655839892,
+  "delta.txt": 1655837959,
+  "notes.md": 1655838000,
+  "run.sh": 1655838500,
+  "sub": 1655839999,
+  "zub": 1655837000
+ },
+ "backspace": {
+  "": null,
+  "  <tmp>/  ": "  <tmp>/",
+  "/": null,
+  "<tmp>": "/tmp/",
+  "<tmp>/": "/tmp/",
+  "<tmp>/alpha.txt": "<tmp>/",
+  "<tmp>/sub/": "<tmp>/",
+  "a/b": "a/",
+  "x": null,
+  "~/": null,
+  "~/.": "./"
+ },
+ "base": "ulauncher-rs-file-oracle-b5ztb5r4",
+ "effects": {
+  "": [
+   {
+    "results": [],
+    "type": "effect:render_results"
+   }
+  ],
+  "   ": [
+   {
+    "results": [],
+    "type": "effect:render_results"
+   }
+  ],
+  "$HOME/": [
+   {
+    "query": "~/",
+    "type": "effect:set_query"
+   }
+  ],
+  "$ULAUNCHER_TEST_UNSET/": [
+   {
+    "results": [],
+    "type": "effect:render_results"
+   }
+  ],
+  "${HOME}/Downloads": [
+   {
+    "query": "~/Downloads",
+    "type": "effect:set_query"
+   }
+  ],
+  "<tmp>": [
+   {
+    "results": [
+     {
+      "actions": [
+       {
+        "icon": "folder-open",
+        "id": "go_to",
+        "name": "Open"
+       },
+       {
+        "icon": "system-file-manager",
+        "id": "open",
+        "name": "Open in file manager"
+       },
+       {
+        "icon": "system-run",
+        "id": "open_with",
+        "name": "Open with..."
+       },
+       {
+        "icon": "edit-copy",
+        "id": "copy_path",
+        "name": "Copy path"
+       }
+      ],
+      "compact": true,
+      "highlightable": true,
+      "icon": "folder",
+      "name": "sub",
+      "path": "<tmp>/sub"
+     },
+     {
+      "actions": [
+       {
+        "icon": "folder-open",
+        "id": "go_to",
+        "name": "Open"
+       },
+       {
+        "icon": "system-file-manager",
+        "id": "open",
+        "name": "Open in file manager"
+       },
+       {
+        "icon": "system-run",
+        "id": "open_with",
+        "name": "Open with..."
+       },
+       {
+        "icon": "edit-copy",
+        "id": "copy_path",
+        "name": "Copy path"
+       }
+      ],
+      "compact": true,
+      "highlightable": true,
+      "icon": "folder",
+      "name": "zub",
+      "path": "<tmp>/zub"
+     },
+     {
+      "actions": [
+       {
+        "icon": "document-open",
+        "id": "open",
+        "name": "Open file"
+       },
+       {
+        "icon": "system-run",
+        "id": "open_with",
+        "name": "Open with..."
+       },
+       {
+        "icon": "folder-open",
+        "id": "open_parent",
+        "name": "Open containing folder"
+       },
+       {
+        "icon": "edit-copy",
+        "id": "copy_path",
+        "name": "Copy path"
+       }
+      ],
+      "compact": true,
+      "highlightable": true,
+      "icon": "text-plain",
+      "name": "charlie.txt",
+      "path": "<tmp>/charlie.txt"
+     },
+     {
+      "actions": [
+       {
+        "icon": "document-open",
+        "id": "open",
+        "name": "Open file"
+       },
+       {
+        "icon": "system-run",
+        "id": "open_with",
+        "name": "Open with..."
+       },
+       {
+        "icon": "folder-open",
+        "id": "open_parent",
+        "name": "Open containing folder"
+       },
+       {
+        "icon": "edit-copy",
+        "id": "copy_path",
+        "name": "Copy path"
+       }
+      ],
+      "compact": true,
+      "highlightable": true,
+      "icon": "text-plain",
+      "name": "bravo.txt",
+      "path": "<tmp>/bravo.txt"
+     },
+     {
+      "actions": [
+       {
+        "icon": "document-open",
+        "id": "open",
+        "name": "Open file"
+       },
+       {
+        "icon": "system-run",
+        "id": "open_with",
+        "name": "Open with..."
+       },
+       {
+        "icon": "folder-open",
+        "id": "open_parent",
+        "name": "Open containing folder"
+       },
+       {
+        "icon": "edit-copy",
+        "id": "copy_path",
+        "name": "Copy path"
+       }
+      ],
+      "compact": true,
+      "highlightable": true,
+      "icon": "application-x-sh",
+      "name": "run.sh",
+      "path": "<tmp>/run.sh"
+     },
+     {
+      "actions": [
+       {
+        "icon": "document-open",
+        "id": "open",
+        "name": "Open file"
+       },
+       {
+        "icon": "system-run",
+        "id": "open_with",
+        "name": "Open with..."
+       },
+       {
+        "icon": "folder-open",
+        "id": "open_parent",
+        "name": "Open containing folder"
+       },
+       {
+        "icon": "edit-copy",
+        "id": "copy_path",
+        "name": "Copy path"
+       }
+      ],
+      "compact": true,
+      "highlightable": true,
+      "icon": "text-markdown",
+      "name": "notes.md",
+      "path": "<tmp>/notes.md"
+     },
+     {
+      "actions": [
+       {
+        "icon": "document-open",
+        "id": "open",
+        "name": "Open file"
+       },
+       {
+        "icon": "system-run",
+        "id": "open_with",
+        "name": "Open with..."
+       },
+       {
+        "icon": "folder-open",
+        "id": "open_parent",
+        "name": "Open containing folder"
+       },
+       {
+        "icon": "edit-copy",
+        "id": "copy_path",
+        "name": "Copy path"
+       }
+      ],
+      "compact": true,
+      "highlightable": true,
+      "icon": "text-plain",
+      "name": "delta.txt",
+      "path": "<tmp>/delta.txt"
+     },
+     {
+      "actions": [
+       {
+        "icon": "document-open",
+        "id": "open",
+        "name": "Open file"
+       },
+       {
+        "icon": "system-run",
+        "id": "open_with",
+        "name": "Open with..."
+       },
+       {
+        "icon": "folder-open",
+        "id": "open_parent",
+        "name": "Open containing folder"
+       },
+       {
+        "icon": "edit-copy",
+        "id": "copy_path",
+        "name": "Copy path"
+       }
+      ],
+      "compact": true,
+      "highlightable": true,
+      "icon": "text-plain",
+      "name": "alpha.txt",
+      "path": "<tmp>/alpha.txt"
+     }
+    ],
+    "type": "effect:render_results"
+   }
+  ],
+  "<tmp>/": [
+   {
+    "results": [
+     {
+      "actions": [
+       {
+        "icon": "folder-open",
+        "id": "go_to",
+        "name": "Open"
+       },
+       {
+        "icon": "system-file-manager",
+        "id": "open",
+        "name": "Open in file manager"
+       },
+       {
+        "icon": "system-run",
+        "id": "open_with",
+        "name": "Open with..."
+       },
+       {
+        "icon": "edit-copy",
+        "id": "copy_path",
+        "name": "Copy path"
+       }
+      ],
+      "compact": true,
+      "highlightable": true,
+      "icon": "folder",
+      "name": "sub",
+      "path": "<tmp>/sub"
+     },
+     {
+      "actions": [
+       {
+        "icon": "folder-open",
+        "id": "go_to",
+        "name": "Open"
+       },
+       {
+        "icon": "system-file-manager",
+        "id": "open",
+        "name": "Open in file manager"
+       },
+       {
+        "icon": "system-run",
+        "id": "open_with",
+        "name": "Open with..."
+       },
+       {
+        "icon": "edit-copy",
+        "id": "copy_path",
+        "name": "Copy path"
+       }
+      ],
+      "compact": true,
+      "highlightable": true,
+      "icon": "folder",
+      "name": "zub",
+      "path": "<tmp>/zub"
+     },
+     {
+      "actions": [
+       {
+        "icon": "document-open",
+        "id": "open",
+        "name": "Open file"
+       },
+       {
+        "icon": "system-run",
+        "id": "open_with",
+        "name": "Open with..."
+       },
+       {
+        "icon": "folder-open",
+        "id": "open_parent",
+        "name": "Open containing folder"
+       },
+       {
+        "icon": "edit-copy",
+        "id": "copy_path",
+        "name": "Copy path"
+       }
+      ],
+      "compact": true,
+      "highlightable": true,
+      "icon": "text-plain",
+      "name": "charlie.txt",
+      "path": "<tmp>/charlie.txt"
+     },
+     {
+      "actions": [
+       {
+        "icon": "document-open",
+        "id": "open",
+        "name": "Open file"
+       },
+       {
+        "icon": "system-run",
+        "id": "open_with",
+        "name": "Open with..."
+       },
+       {
+        "icon": "folder-open",
+        "id": "open_parent",
+        "name": "Open containing folder"
+       },
+       {
+        "icon": "edit-copy",
+        "id": "copy_path",
+        "name": "Copy path"
+       }
+      ],
+      "compact": true,
+      "highlightable": true,
+      "icon": "text-plain",
+      "name": "bravo.txt",
+      "path": "<tmp>/bravo.txt"
+     },
+     {
+      "actions": [
+       {
+        "icon": "document-open",
+        "id": "open",
+        "name": "Open file"
+       },
+       {
+        "icon": "system-run",
+        "id": "open_with",
+        "name": "Open with..."
+       },
+       {
+        "icon": "folder-open",
+        "id": "open_parent",
+        "name": "Open containing folder"
+       },
+       {
+        "icon": "edit-copy",
+        "id": "copy_path",
+        "name": "Copy path"
+       }
+      ],
+      "compact": true,
+      "highlightable": true,
+      "icon": "application-x-sh",
+      "name": "run.sh",
+      "path": "<tmp>/run.sh"
+     },
+     {
+      "actions": [
+       {
+        "icon": "document-open",
+        "id": "open",
+        "name": "Open file"
+       },
+       {
+        "icon": "system-run",
+        "id": "open_with",
+        "name": "Open with..."
+       },
+       {
+        "icon": "folder-open",
+        "id": "open_parent",
+        "name": "Open containing folder"
+       },
+       {
+        "icon": "edit-copy",
+        "id": "copy_path",
+        "name": "Copy path"
+       }
+      ],
+      "compact": true,
+      "highlightable": true,
+      "icon": "text-markdown",
+      "name": "notes.md",
+      "path": "<tmp>/notes.md"
+     },
+     {
+      "actions": [
+       {
+        "icon": "document-open",
+        "id": "open",
+        "name": "Open file"
+       },
+       {
+        "icon": "system-run",
+        "id": "open_with",
+        "name": "Open with..."
+       },
+       {
+        "icon": "folder-open",
+        "id": "open_parent",
+        "name": "Open containing folder"
+       },
+       {
+        "icon": "edit-copy",
+        "id": "copy_path",
+        "name": "Copy path"
+       }
+      ],
+      "compact": true,
+      "highlightable": true,
+      "icon": "text-plain",
+      "name": "delta.txt",
+      "path": "<tmp>/delta.txt"
+     },
+     {
+      "actions": [
+       {
+        "icon": "document-open",
+        "id": "open",
+        "name": "Open file"
+       },
+       {
+        "icon": "system-run",
+        "id": "open_with",
+        "name": "Open with..."
+       },
+       {
+        "icon": "folder-open",
+        "id": "open_parent",
+        "name": "Open containing folder"
+       },
+       {
+        "icon": "edit-copy",
+        "id": "copy_path",
+        "name": "Copy path"
+       }
+      ],
+      "compact": true,
+      "highlightable": true,
+      "icon": "text-plain",
+      "name": "alpha.txt",
+      "path": "<tmp>/alpha.txt"
+     }
+    ],
+    "type": "effect:render_results"
+   }
+  ],
+  "<tmp>/.hid": [
+   {
+    "results": [
+     {
+      "actions": [
+       {
+        "icon": "document-open",
+        "id": "open",
+        "name": "Open file"
+       },
+       {
+        "icon": "system-run",
+        "id": "open_with",
+        "name": "Open with..."
+       },
+       {
+        "icon": "folder-open",
+        "id": "open_parent",
+        "name": "Open containing folder"
+       },
+       {
+        "icon": "edit-copy",
+        "id": "copy_path",
+        "name": "Copy path"
+       }
+      ],
+      "compact": true,
+      "highlightable": true,
+      "icon": "text-plain",
+      "name": ".hidden.txt",
+      "path": "<tmp>/.hidden.txt"
+     }
+    ],
+    "type": "effect:render_results"
+   }
+  ],
+  "<tmp>/alpha": [
+   {
+    "results": [
+     {
+      "actions": [
+       {
+        "icon": "document-open",
+        "id": "open",
+        "name": "Open file"
+       },
+       {
+        "icon": "system-run",
+        "id": "open_with",
+        "name": "Open with..."
+       },
+       {
+        "icon": "folder-open",
+        "id": "open_parent",
+        "name": "Open containing folder"
+       },
+       {
+        "icon": "edit-copy",
+        "id": "copy_path",
+        "name": "Copy path"
+       }
+      ],
+      "compact": true,
+      "highlightable": true,
+      "icon": "text-plain",
+      "name": "alpha.txt",
+      "path": "<tmp>/alpha.txt"
+     }
+    ],
+    "type": "effect:render_results"
+   }
+  ],
+  "<tmp>/alpha.txt": [
+   {
+    "results": [
+     {
+      "actions": [
+       {
+        "icon": "document-open",
+        "id": "open",
+        "name": "Open file"
+       },
+       {
+        "icon": "system-run",
+        "id": "open_with",
+        "name": "Open with..."
+       },
+       {
+        "icon": "folder-open",
+        "id": "open_parent",
+        "name": "Open containing folder"
+       },
+       {
+        "icon": "edit-copy",
+        "id": "copy_path",
+        "name": "Copy path"
+       }
+      ],
+      "compact": true,
+      "highlightable": true,
+      "icon": "text-plain",
+      "name": "alpha.txt",
+      "path": "<tmp>/alpha.txt"
+     }
+    ],
+    "type": "effect:render_results"
+   }
+  ],
+  "<tmp>/ch": [
+   {
+    "results": [
+     {
+      "actions": [
+       {
+        "icon": "document-open",
+        "id": "open",
+        "name": "Open file"
+       },
+       {
+        "icon": "system-run",
+        "id": "open_with",
+        "name": "Open with..."
+       },
+       {
+        "icon": "folder-open",
+        "id": "open_parent",
+        "name": "Open containing folder"
+       },
+       {
+        "icon": "edit-copy",
+        "id": "copy_path",
+        "name": "Copy path"
+       }
+      ],
+      "compact": true,
+      "highlightable": true,
+      "icon": "text-plain",
+      "name": "charlie.txt",
+      "path": "<tmp>/charlie.txt"
+     }
+    ],
+    "type": "effect:render_results"
+   }
+  ],
+  "<tmp>/sub": [
+   {
+    "results": [
+     {
+      "actions": [
+       {
+        "icon": "document-open",
+        "id": "open",
+        "name": "Open file"
+       },
+       {
+        "icon": "system-run",
+        "id": "open_with",
+        "name": "Open with..."
+       },
+       {
+        "icon": "folder-open",
+        "id": "open_parent",
+        "name": "Open containing folder"
+       },
+       {
+        "icon": "edit-copy",
+        "id": "copy_path",
+        "name": "Copy path"
+       }
+      ],
+      "compact": true,
+      "highlightable": true,
+      "icon": "text-plain",
+      "name": "deep.txt",
+      "path": "<tmp>/sub/deep.txt"
+     }
+    ],
+    "type": "effect:render_results"
+   }
+  ],
+  "<tmp>/sub/": [
+   {
+    "results": [
+     {
+      "actions": [
+       {
+        "icon": "document-open",
+        "id": "open",
+        "name": "Open file"
+       },
+       {
+        "icon": "system-run",
+        "id": "open_with",
+        "name": "Open with..."
+       },
+       {
+        "icon": "folder-open",
+        "id": "open_parent",
+        "name": "Open containing folder"
+       },
+       {
+        "icon": "edit-copy",
+        "id": "copy_path",
+        "name": "Copy path"
+       }
+      ],
+      "compact": true,
+      "highlightable": true,
+      "icon": "text-plain",
+      "name": "deep.txt",
+      "path": "<tmp>/sub/deep.txt"
+     }
+    ],
+    "type": "effect:render_results"
+   }
+  ],
+  "<tmp>/sub/deep.txt": [
+   {
+    "results": [
+     {
+      "actions": [
+       {
+        "icon": "document-open",
+        "id": "open",
+        "name": "Open file"
+       },
+       {
+        "icon": "system-run",
+        "id": "open_with",
+        "name": "Open with..."
+       },
+       {
+        "icon": "folder-open",
+        "id": "open_parent",
+        "name": "Open containing folder"
+       },
+       {
+        "icon": "edit-copy",
+        "id": "copy_path",
+        "name": "Copy path"
+       }
+      ],
+      "compact": true,
+      "highlightable": true,
+      "icon": "text-plain",
+      "name": "deep.txt",
+      "path": "<tmp>/sub/deep.txt"
+     }
+    ],
+    "type": "effect:render_results"
+   }
+  ],
+  "<tmp>/zzz": [
+   {
+    "results": [],
+    "type": "effect:render_results"
+   }
+  ],
+  "~~": [
+   {
+    "results": [],
+    "type": "effect:render_results"
+   }
+  ]
+ },
+ "executable": "run.sh",
+ "icons": {
+  ".hidden.txt": "text-plain",
+  "alpha.txt": "text-plain",
+  "loop": "unknown",
+  "notes.md": "text-markdown",
+  "run.sh": "application-x-sh",
+  "sub": "folder",
+  "zub": "folder"
+ },
+ "listings": {
+  "by_atime": [
+   "sub",
+   "zub",
+   "charlie.txt",
+   "bravo.txt",
+   "run.sh",
+   "notes.md",
+   "delta.txt",
+   "alpha.txt",
+   ".hidden.txt"
+  ],
+  "by_name": [
+   ".hidden.txt",
+   "alpha.txt",
+   "bravo.txt",
+   "charlie.txt",
+   "delta.txt",
+   "loop",
+   "notes.md",
+   "run.sh",
+   "sub",
+   "zub"
+  ],
+  "sub": [
+   "deep.txt"
+  ]
+ },
+ "matches": {
+  " ": false,
+  " /foo": true,
+  "$HOME/Videos": true,
+  "+": false,
+  "/": true,
+  "<tmp>/": true,
+  "test": false,
+  "~": true
+ },
+ "queries": [
+  "<tmp>/",
+  "<tmp>",
+  "<tmp>/alpha.txt",
+  "<tmp>/alpha",
+  "<tmp>/sub",
+  "<tmp>/sub/",
+  "<tmp>/sub/deep.txt",
+  "<tmp>/ch",
+  "<tmp>/.hid",
+  "<tmp>/zzz",
+  "~~",
+  "",
+  "   ",
+  "$HOME/",
+  "${HOME}/Downloads",
+  "$ULAUNCHER_TEST_UNSET/"
+ ],
+ "tmp": "<tmp>"
+}

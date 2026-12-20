@@ -1,0 +1,4206 @@
+{
+ "app_mode": {
+  "home_results": [
+   {
+    "_executable": "true",
+    "actions": {
+     "launch": {
+      "name": "Launch application"
+     }
+    },
+    "app_id": "plainapp.desktop",
+    "compact": false,
+    "description": "Does plain things",
+    "highlightable": false,
+    "keyword": "",
+    "keywords": [
+     "plain",
+     "simple",
+     "utility"
+    ],
+    "name": "Plain App",
+    "searchable": true,
+    "wrap": false
+   },
+   {
+    "_executable": "true",
+    "actions": {
+     "action:private": {
+      "name": "Private mode"
+     },
+     "action:unnamed": {
+      "name": "Unnamed"
+     },
+     "action:window": {
+      "name": "Open a window"
+     },
+     "launch": {
+      "name": "Launch application"
+     }
+    },
+    "app_id": "actionapp.desktop",
+    "compact": false,
+    "description": "",
+    "highlightable": false,
+    "keyword": "",
+    "keywords": [],
+    "name": "Action App",
+    "searchable": true,
+    "wrap": false
+   },
+   {
+    "_executable": "true",
+    "actions": {
+     "launch": {
+      "name": "Launch application"
+     }
+    },
+    "app_id": "noiconapp.desktop",
+    "compact": false,
+    "description": "",
+    "highlightable": false,
+    "keyword": "",
+    "keywords": [],
+    "name": "No Icon App",
+    "searchable": true,
+    "wrap": false
+   }
+  ],
+  "trigger_ids": [
+   "genericapp.desktop",
+   "actionapp.desktop",
+   "termapp.desktop",
+   "termknown.desktop",
+   "termempty.desktop",
+   "pathapp.desktop",
+   "plainapp.desktop",
+   "termwitharg.desktop",
+   "termunknown.desktop",
+   "noiconapp.desktop",
+   "wmclassapp.desktop",
+   "forus.desktop",
+   "notifyapp.desktop",
+   "quotedapp.desktop",
+   "tryexecapp.desktop",
+   "termdupe.desktop"
+  ],
+  "trigger_names": [
+   "Generic App",
+   "Action App",
+   "Term App",
+   "TermKnownArg",
+   "TermEmptyArg",
+   "Path App",
+   "Plain App",
+   "TermWithArg",
+   "TermUnknown",
+   "No Icon App",
+   "WM Class App",
+   "For Us",
+   "Notify App",
+   "Quoted App",
+   "TryExec App",
+   "aTermDupe"
+  ]
+ },
+ "apps": {
+  "actionapp.desktop": {
+   "_executable": "true",
+   "app_id": "actionapp.desktop",
+   "icon": "dialog-information",
+   "json": {
+    "_executable": "true",
+    "actions": {
+     "action:private": {
+      "name": "Private mode"
+     },
+     "action:unnamed": {
+      "name": "Unnamed"
+     },
+     "action:window": {
+      "name": "Open a window"
+     },
+     "launch": {
+      "name": "Launch application"
+     }
+    },
+    "app_id": "actionapp.desktop",
+    "compact": false,
+    "description": "",
+    "highlightable": false,
+    "keyword": "",
+    "keywords": [],
+    "name": "Action App",
+    "searchable": true,
+    "wrap": false
+   },
+   "keywords": [],
+   "search_scores": {
+    "app": 99.76720984369804,
+    "does": 12.481278082875686,
+    "nothing": 11.42857142857143,
+    "plain": 9.990009990009991,
+    "plainapp": 62.48437890527368,
+    "simple": 16.655562958027982,
+    "true": 80.0
+   },
+   "searchable_fields": [
+    [
+     "Action App",
+     1.0
+    ],
+    [
+     "true",
+     0.8
+    ],
+    [
+     "",
+     0.7
+    ]
+   ]
+  },
+  "dbusapp.desktop": {
+   "_executable": "",
+   "app_id": "dbusapp.desktop",
+   "icon": "dialog-information",
+   "json": {
+    "_executable": "",
+    "actions": {
+     "launch": {
+      "name": "Launch application"
+     }
+    },
+    "app_id": "dbusapp.desktop",
+    "compact": false,
+    "description": "",
+    "highlightable": false,
+    "keyword": "",
+    "keywords": [],
+    "name": "DBus App",
+    "searchable": true,
+    "wrap": false
+   },
+   "keywords": [],
+   "search_scores": {
+    "app": 94.84193011647255,
+    "does": 35.5894105894106,
+    "nothing": 0.0,
+    "plain": 9.494303417949231,
+    "plainapp": 35.625,
+    "simple": 15.828057314228593,
+    "true": 11.863136863136866
+   },
+   "searchable_fields": [
+    [
+     "DBus App",
+     0.9500000000000001
+    ],
+    [
+     "",
+     0.7600000000000001
+    ],
+    [
+     "",
+     0.665
+    ]
+   ]
+  },
+  "forus.desktop": {
+   "_executable": "true",
+   "app_id": "forus.desktop",
+   "icon": "dialog-error",
+   "json": {
+    "_executable": "true",
+    "actions": {
+     "launch": {
+      "name": "Launch application"
+     }
+    },
+    "app_id": "forus.desktop",
+    "compact": false,
+    "description": "",
+    "highlightable": false,
+    "keyword": "",
+    "keywords": [],
+    "name": "For Us",
+    "searchable": true,
+    "wrap": false
+   },
+   "keywords": [],
+   "search_scores": {
+    "app": 0.0,
+    "does": 23.738130934532737,
+    "nothing": 10.85714285714286,
+    "plain": 0.0,
+    "plainapp": 0.0,
+    "simple": 7.916666666666666,
+    "true": 76.00000000000001
+   },
+   "searchable_fields": [
+    [
+     "For Us",
+     0.9500000000000001
+    ],
+    [
+     "true",
+     0.7600000000000001
+    ],
+    [
+     "",
+     0.665
+    ]
+   ]
+  },
+  "genericapp.desktop": {
+   "_executable": "true",
+   "app_id": "genericapp.desktop",
+   "icon": "dialog-question",
+   "json": {
+    "_executable": "true",
+    "actions": {
+     "launch": {
+      "name": "Launch application"
+     }
+    },
+    "app_id": "genericapp.desktop",
+    "compact": false,
+    "description": "Generic description",
+    "highlightable": false,
+    "keyword": "",
+    "keywords": [],
+    "name": "Generic App",
+    "searchable": true,
+    "wrap": false
+   },
+   "keywords": [],
+   "search_scores": {
+    "app": 94.74734042553192,
+    "does": 41.407222914072236,
+    "nothing": 14.225613234455222,
+    "plain": 19.894295971280417,
+    "plainapp": 41.54691990503561,
+    "simple": 16.58905704307335,
+    "true": 76.00000000000001
+   },
+   "searchable_fields": [
+    [
+     "Generic App",
+     0.9500000000000001
+    ],
+    [
+     "true",
+     0.7600000000000001
+    ],
+    [
+     "Generic description",
+     0.665
+    ]
+   ]
+  },
+  "hiddenapp.desktop": {
+   "_executable": "true",
+   "app_id": "hiddenapp.desktop",
+   "icon": "dialog-error",
+   "json": {
+    "_executable": "true",
+    "actions": {
+     "launch": {
+      "name": "Launch application"
+     }
+    },
+    "app_id": "hiddenapp.desktop",
+    "compact": false,
+    "description": "",
+    "highlightable": false,
+    "keyword": "",
+    "keywords": [],
+    "name": "Hidden App",
+    "searchable": true,
+    "wrap": false
+   },
+   "keywords": [],
+   "search_scores": {
+    "app": 94.77884935151314,
+    "does": 23.714428357463806,
+    "nothing": 33.9140368413537,
+    "plain": 9.490509490509492,
+    "plainapp": 47.488127968007994,
+    "simple": 15.822784810126585,
+    "true": 76.00000000000001
+   },
+   "searchable_fields": [
+    [
+     "Hidden App",
+     0.9500000000000001
+    ],
+    [
+     "true",
+     0.7600000000000001
+    ],
+    [
+     "",
+     0.665
+    ]
+   ]
+  },
+  "noiconapp.desktop": {
+   "_executable": "true",
+   "app_id": "noiconapp.desktop",
+   "icon": "",
+   "json": {
+    "_executable": "true",
+    "actions": {
+     "launch": {
+      "name": "Launch application"
+     }
+    },
+    "app_id": "noiconapp.desktop",
+    "compact": false,
+    "description": "",
+    "highlightable": false,
+    "keyword": "",
+    "keywords": [],
+    "name": "No Icon App",
+    "searchable": true,
+    "wrap": false
+   },
+   "keywords": [],
+   "search_scores": {
+    "app": 97.24069148936171,
+    "does": 12.166209134015475,
+    "nothing": 48.7221587664192,
+    "plain": 9.738314023172194,
+    "plainapp": 54.823191303261275,
+    "simple": 24.35470441298918,
+    "true": 78.00000000000001
+   },
+   "searchable_fields": [
+    [
+     "No Icon App",
+     0.9750000000000001
+    ],
+    [
+     "true",
+     0.7800000000000001
+    ],
+    [
+     "",
+     0.6825
+    ]
+   ]
+  },
+  "notforus.desktop": {
+   "_executable": "true",
+   "app_id": "notforus.desktop",
+   "icon": "dialog-error",
+   "json": {
+    "_executable": "true",
+    "actions": {
+     "launch": {
+      "name": "Launch application"
+     }
+    },
+    "app_id": "notforus.desktop",
+    "compact": false,
+    "description": "",
+    "highlightable": false,
+    "keyword": "",
+    "keywords": [],
+    "name": "Not For Us",
+    "searchable": true,
+    "wrap": false
+   },
+   "keywords": [],
+   "search_scores": {
+    "app": 0.0,
+    "does": 23.714428357463806,
+    "nothing": 40.69684420962445,
+    "plain": 18.981018981018984,
+    "plainapp": 11.872031992001999,
+    "simple": 7.911392405063291,
+    "true": 76.00000000000001
+   },
+   "searchable_fields": [
+    [
+     "Not For Us",
+     0.9500000000000001
+    ],
+    [
+     "true",
+     0.7600000000000001
+    ],
+    [
+     "",
+     0.665
+    ]
+   ]
+  },
+  "notifyapp.desktop": {
+   "_executable": "true",
+   "app_id": "notifyapp.desktop",
+   "icon": "dialog-information",
+   "json": {
+    "_executable": "true",
+    "actions": {
+     "launch": {
+      "name": "Launch application"
+     }
+    },
+    "app_id": "notifyapp.desktop",
+    "compact": false,
+    "description": "",
+    "highlightable": false,
+    "keyword": "",
+    "keywords": [],
+    "name": "Notify App",
+    "searchable": true,
+    "wrap": false
+   },
+   "keywords": [],
+   "search_scores": {
+    "app": 94.77884935151314,
+    "does": 11.857214178731903,
+    "nothing": 47.47965157789519,
+    "plain": 9.490509490509492,
+    "plainapp": 41.552111972007,
+    "simple": 15.822784810126585,
+    "true": 76.00000000000001
+   },
+   "searchable_fields": [
+    [
+     "Notify App",
+     0.9500000000000001
+    ],
+    [
+     "true",
+     0.7600000000000001
+    ],
+    [
+     "",
+     0.665
+    ]
+   ]
+  },
+  "pathapp.desktop": {
+   "_executable": "true",
+   "app_id": "pathapp.desktop",
+   "icon": "dialog-information",
+   "json": {
+    "_executable": "true",
+    "actions": {
+     "launch": {
+      "name": "Launch application"
+     }
+    },
+    "app_id": "pathapp.desktop",
+    "compact": false,
+    "description": "",
+    "highlightable": false,
+    "keyword": "",
+    "keywords": [],
+    "name": "Path App",
+    "searchable": true,
+    "wrap": false
+   },
+   "keywords": [],
+   "search_scores": {
+    "app": 94.84193011647255,
+    "does": 9.500000000000002,
+    "nothing": 20.354235109270107,
+    "plain": 28.4829102538477,
+    "plainapp": 53.43750000000001,
+    "simple": 15.82805731422859,
+    "true": 76.00000000000001
+   },
+   "searchable_fields": [
+    [
+     "Path App",
+     0.9500000000000001
+    ],
+    [
+     "true",
+     0.7600000000000001
+    ],
+    [
+     "",
+     0.665
+    ]
+   ]
+  },
+  "plainapp.desktop": {
+   "_executable": "true",
+   "app_id": "plainapp.desktop",
+   "icon": "plain-icon",
+   "json": {
+    "_executable": "true",
+    "actions": {
+     "launch": {
+      "name": "Launch application"
+     }
+    },
+    "app_id": "plainapp.desktop",
+    "compact": false,
+    "description": "Does plain things",
+    "highlightable": false,
+    "keyword": "",
+    "keywords": [
+     "plain",
+     "simple",
+     "utility"
+    ],
+    "name": "Plain App",
+    "searchable": true,
+    "wrap": false
+   },
+   "keywords": [
+    "plain",
+    "simple",
+    "utility"
+   ],
+   "search_scores": {
+    "app": 102.29540918163673,
+    "does": 71.51756790431098,
+    "nothing": 56.29457917261055,
+    "plain": 102.41806554756195,
+    "plainapp": 102.48718910136232,
+    "simple": 61.499999999999986,
+    "true": 82.0
+   },
+   "searchable_fields": [
+    [
+     "Plain App",
+     1.025
+    ],
+    [
+     "true",
+     0.82
+    ],
+    [
+     "Does plain things",
+     0.7174999999999999
+    ],
+    [
+     "plain",
+     0.6149999999999999
+    ],
+    [
+     "simple",
+     0.6149999999999999
+    ],
+    [
+     "utility",
+     0.6149999999999999
+    ]
+   ]
+  },
+  "quotedapp.desktop": {
+   "_executable": "sh",
+   "app_id": "quotedapp.desktop",
+   "icon": "dialog-information",
+   "json": {
+    "_executable": "sh",
+    "actions": {
+     "launch": {
+      "name": "Launch application"
+     }
+    },
+    "app_id": "quotedapp.desktop",
+    "compact": false,
+    "description": "",
+    "highlightable": false,
+    "keyword": "",
+    "keywords": [],
+    "name": "Quoted App",
+    "searchable": true,
+    "wrap": false
+   },
+   "keywords": [],
+   "search_scores": {
+    "app": 94.77884935151314,
+    "does": 19.000000000000004,
+    "nothing": 20.348422104812226,
+    "plain": 9.490509490509492,
+    "plainapp": 35.616095976006,
+    "simple": 12.666666666666666,
+    "true": 23.714428357463806
+   },
+   "searchable_fields": [
+    [
+     "Quoted App",
+     0.9500000000000001
+    ],
+    [
+     "sh",
+     0.7600000000000001
+    ],
+    [
+     "",
+     0.665
+    ]
+   ]
+  },
+  "termapp.desktop": {
+   "_executable": "true",
+   "app_id": "termapp.desktop",
+   "icon": "utilities-terminal",
+   "json": {
+    "_executable": "true",
+    "actions": {
+     "launch": {
+      "name": "Launch application"
+     }
+    },
+    "app_id": "termapp.desktop",
+    "compact": false,
+    "description": "",
+    "highlightable": false,
+    "keyword": "",
+    "keywords": [],
+    "name": "Term App",
+    "searchable": true,
+    "wrap": false
+   },
+   "keywords": [],
+   "search_scores": {
+    "app": 94.84193011647255,
+    "does": 11.863136863136866,
+    "nothing": 13.569490072846737,
+    "plain": 9.494303417949231,
+    "plainapp": 35.625,
+    "simple": 15.828057314228593,
+    "true": 76.00000000000001
+   },
+   "searchable_fields": [
+    [
+     "Term App",
+     0.9500000000000001
+    ],
+    [
+     "true",
+     0.7600000000000001
+    ],
+    [
+     "",
+     0.665
+    ]
+   ]
+  },
+  "termdupe.desktop": {
+   "_executable": "true",
+   "app_id": "termdupe.desktop",
+   "icon": "utilities-terminal",
+   "json": {
+    "_executable": "true",
+    "actions": {
+     "launch": {
+      "name": "Launch application"
+     }
+    },
+    "app_id": "termdupe.desktop",
+    "compact": false,
+    "description": "",
+    "highlightable": false,
+    "keyword": "",
+    "keywords": [],
+    "name": "aTermDupe",
+    "searchable": true,
+    "wrap": false
+   },
+   "keywords": [],
+   "search_scores": {
+    "app": 47.40518962075849,
+    "does": 23.720349563046195,
+    "nothing": 10.85714285714286,
+    "plain": 9.49240607513989,
+    "plainapp": 5.936757905261842,
+    "simple": 23.738130934532744,
+    "true": 76.00000000000001
+   },
+   "searchable_fields": [
+    [
+     "aTermDupe",
+     0.9500000000000001
+    ],
+    [
+     "true",
+     0.7600000000000001
+    ],
+    [
+     "",
+     0.665
+    ]
+   ]
+  },
+  "termempty.desktop": {
+   "_executable": "sh",
+   "app_id": "termempty.desktop",
+   "icon": "utilities-terminal",
+   "json": {
+    "_executable": "sh",
+    "actions": {
+     "launch": {
+      "name": "Launch application"
+     }
+    },
+    "app_id": "termempty.desktop",
+    "compact": false,
+    "description": "",
+    "highlightable": false,
+    "keyword": "",
+    "keywords": [],
+    "name": "TermEmptyArg",
+    "searchable": true,
+    "wrap": false
+   },
+   "keywords": [],
+   "search_scores": {
+    "app": 15.785975407111996,
+    "does": 19.000000000000004,
+    "nothing": 20.342612419700217,
+    "plain": 18.97343718793689,
+    "plainapp": 11.869065467266369,
+    "simple": 23.726273726273728,
+    "true": 47.405189620758485
+   },
+   "searchable_fields": [
+    [
+     "TermEmptyArg",
+     0.9500000000000001
+    ],
+    [
+     "sh",
+     0.7600000000000001
+    ],
+    [
+     "",
+     0.665
+    ]
+   ]
+  },
+  "termhidden.desktop": {
+   "_executable": "true",
+   "app_id": "termhidden.desktop",
+   "icon": "utilities-terminal",
+   "json": {
+    "_executable": "true",
+    "actions": {
+     "launch": {
+      "name": "Launch application"
+     }
+    },
+    "app_id": "termhidden.desktop",
+    "compact": false,
+    "description": "",
+    "highlightable": false,
+    "keyword": "",
+    "keywords": [],
+    "name": "TermHidden",
+    "searchable": true,
+    "wrap": false
+   },
+   "keywords": [],
+   "search_scores": {
+    "app": 0.0,
+    "does": 23.714428357463806,
+    "nothing": 40.69684420962445,
+    "plain": 18.981018981018984,
+    "plainapp": 11.872031992001999,
+    "simple": 15.822784810126585,
+    "true": 76.00000000000001
+   },
+   "searchable_fields": [
+    [
+     "TermHidden",
+     0.9500000000000001
+    ],
+    [
+     "true",
+     0.7600000000000001
+    ],
+    [
+     "",
+     0.665
+    ]
+   ]
+  },
+  "termknown.desktop": {
+   "_executable": "false",
+   "app_id": "termknown.desktop",
+   "icon": "utilities-terminal",
+   "json": {
+    "_executable": "false",
+    "actions": {
+     "launch": {
+      "name": "Launch application"
+     }
+    },
+    "app_id": "termknown.desktop",
+    "compact": false,
+    "description": "",
+    "highlightable": false,
+    "keyword": "",
+    "keywords": [],
+    "name": "TermKnownArg",
+    "searchable": true,
+    "wrap": false
+   },
+   "keywords": [],
+   "search_scores": {
+    "app": 15.785975407111996,
+    "does": 11.851297405189621,
+    "nothing": 33.9043540328337,
+    "plain": 9.486718593968444,
+    "plainapp": 17.803598200899554,
+    "simple": 12.66666666666667,
+    "true": 35.553892215568865
+   },
+   "searchable_fields": [
+    [
+     "TermKnownArg",
+     0.9500000000000001
+    ],
+    [
+     "false",
+     0.7600000000000001
+    ],
+    [
+     "",
+     0.665
+    ]
+   ]
+  },
+  "termunknown.desktop": {
+   "_executable": "env",
+   "app_id": "termunknown.desktop",
+   "icon": "utilities-terminal",
+   "json": {
+    "_executable": "env",
+    "actions": {
+     "launch": {
+      "name": "Launch application"
+     }
+    },
+    "app_id": "termunknown.desktop",
+    "compact": false,
+    "description": "",
+    "highlightable": false,
+    "keyword": "",
+    "keywords": [],
+    "name": "TermUnknown",
+    "searchable": true,
+    "wrap": false
+   },
+   "keywords": [],
+   "search_scores": {
+    "app": 0.0,
+    "does": 19.000000000000004,
+    "nothing": 27.127355796687613,
+    "plain": 9.488613663603676,
+    "plainapp": 5.935274272147945,
+    "simple": 12.666666666666666,
+    "true": 47.417020214624415
+   },
+   "searchable_fields": [
+    [
+     "TermUnknown",
+     0.9500000000000001
+    ],
+    [
+     "env",
+     0.7600000000000001
+    ],
+    [
+     "",
+     0.665
+    ]
+   ]
+  },
+  "termwitharg.desktop": {
+   "_executable": "true",
+   "app_id": "termwitharg.desktop",
+   "icon": "utilities-terminal",
+   "json": {
+    "_executable": "true",
+    "actions": {
+     "launch": {
+      "name": "Launch application"
+     }
+    },
+    "app_id": "termwitharg.desktop",
+    "compact": false,
+    "description": "",
+    "highlightable": false,
+    "keyword": "",
+    "keywords": [],
+    "name": "TermWithArg",
+    "searchable": true,
+    "wrap": false
+   },
+   "keywords": [],
+   "search_scores": {
+    "app": 15.79122340425532,
+    "does": 11.854255053656104,
+    "nothing": 27.127355796687613,
+    "plain": 9.488613663603676,
+    "plainapp": 5.935274272147945,
+    "simple": 7.91007493755204,
+    "true": 76.00000000000001
+   },
+   "searchable_fields": [
+    [
+     "TermWithArg",
+     0.9500000000000001
+    ],
+    [
+     "true",
+     0.7600000000000001
+    ],
+    [
+     "",
+     0.665
+    ]
+   ]
+  },
+  "tryexecapp.desktop": {
+   "_executable": "false",
+   "app_id": "tryexecapp.desktop",
+   "icon": "dialog-information",
+   "json": {
+    "_executable": "false",
+    "actions": {
+     "launch": {
+      "name": "Launch application"
+     }
+    },
+    "app_id": "tryexecapp.desktop",
+    "compact": false,
+    "description": "",
+    "highlightable": false,
+    "keyword": "",
+    "keywords": [],
+    "name": "TryExec App",
+    "searchable": true,
+    "wrap": false
+   },
+   "keywords": [],
+   "search_scores": {
+    "app": 94.74734042553192,
+    "does": 11.854255053656104,
+    "nothing": 13.563677898343807,
+    "plain": 9.488613663603676,
+    "plainapp": 35.611645632887665,
+    "simple": 12.66666666666667,
+    "true": 59.27127526828052
+   },
+   "searchable_fields": [
+    [
+     "TryExec App",
+     0.9500000000000001
+    ],
+    [
+     "false",
+     0.7600000000000001
+    ],
+    [
+     "",
+     0.665
+    ]
+   ]
+  },
+  "wmclassapp.desktop": {
+   "_executable": "true",
+   "app_id": "wmclassapp.desktop",
+   "icon": "dialog-information",
+   "json": {
+    "_executable": "true",
+    "actions": {
+     "launch": {
+      "name": "Launch application"
+     }
+    },
+    "app_id": "wmclassapp.desktop",
+    "compact": false,
+    "description": "",
+    "highlightable": false,
+    "keyword": "",
+    "keywords": [],
+    "name": "WM Class App",
+    "searchable": true,
+    "wrap": false
+   },
+   "keywords": [],
+   "search_scores": {
+    "app": 94.715852442672,
+    "does": 11.851297405189621,
+    "nothing": 10.85714285714286,
+    "plain": 28.460155781905343,
+    "plainapp": 53.41079460269866,
+    "simple": 15.817515817515819,
+    "true": 76.00000000000001
+   },
+   "searchable_fields": [
+    [
+     "WM Class App",
+     0.9500000000000001
+    ],
+    [
+     "true",
+     0.7600000000000001
+    ],
+    [
+     "",
+     0.665
+    ]
+   ]
+  }
+ },
+ "binaries": [
+  "env",
+  "false",
+  "sh",
+  "true"
+ ],
+ "commands": {
+  "actionapp.desktop": {
+   "action_names": [
+    "Open a window",
+    "Private mode",
+    "Unnamed"
+   ],
+   "actions": {
+    "private": "true --private",
+    "unnamed": "true --unnamed",
+    "window": "true --wave"
+   },
+   "boolean_dbus": false,
+   "boolean_single_main_window": false,
+   "boolean_startup_notify": false,
+   "boolean_terminal": false,
+   "categories": null,
+   "commandline": "true",
+   "description": null,
+   "display_name": "Action App",
+   "exec": "true",
+   "executable": "true",
+   "filename": "<data-home>/applications/actionapp.desktop",
+   "generic_name": null,
+   "id": "actionapp.desktop",
+   "keywords": [],
+   "list_actions": [
+    "window",
+    "private",
+    "unnamed"
+   ],
+   "nodisplay": false,
+   "show_in": true,
+   "startup_wm_class": null,
+   "string_icon": "dialog-information",
+   "string_path": null
+  },
+  "dbusapp.desktop": {
+   "action_names": [],
+   "actions": {},
+   "boolean_dbus": true,
+   "boolean_single_main_window": false,
+   "boolean_startup_notify": false,
+   "boolean_terminal": false,
+   "categories": null,
+   "commandline": null,
+   "description": null,
+   "display_name": "DBus App",
+   "exec": null,
+   "executable": null,
+   "filename": "<data-home>/applications/dbusapp.desktop",
+   "generic_name": null,
+   "id": "dbusapp.desktop",
+   "keywords": [],
+   "list_actions": [],
+   "nodisplay": false,
+   "show_in": true,
+   "startup_wm_class": null,
+   "string_icon": "dialog-information",
+   "string_path": null
+  },
+  "forus.desktop": {
+   "action_names": [],
+   "actions": {},
+   "boolean_dbus": false,
+   "boolean_single_main_window": false,
+   "boolean_startup_notify": false,
+   "boolean_terminal": false,
+   "categories": null,
+   "commandline": "true",
+   "description": null,
+   "display_name": "For Us",
+   "exec": "true",
+   "executable": "true",
+   "filename": "<data-home>/applications/forus.desktop",
+   "generic_name": null,
+   "id": "forus.desktop",
+   "keywords": [],
+   "list_actions": [],
+   "nodisplay": false,
+   "show_in": true,
+   "startup_wm_class": null,
+   "string_icon": "dialog-error",
+   "string_path": null
+  },
+  "genericapp.desktop": {
+   "action_names": [],
+   "actions": {},
+   "boolean_dbus": false,
+   "boolean_single_main_window": false,
+   "boolean_startup_notify": false,
+   "boolean_terminal": false,
+   "categories": null,
+   "commandline": "true",
+   "description": null,
+   "display_name": "Generic App",
+   "exec": "true",
+   "executable": "true",
+   "filename": "<data-home>/applications/genericapp.desktop",
+   "generic_name": "Generic description",
+   "id": "genericapp.desktop",
+   "keywords": [],
+   "list_actions": [],
+   "nodisplay": false,
+   "show_in": true,
+   "startup_wm_class": null,
+   "string_icon": "dialog-question",
+   "string_path": null
+  },
+  "hiddenapp.desktop": {
+   "action_names": [],
+   "actions": {},
+   "boolean_dbus": false,
+   "boolean_single_main_window": false,
+   "boolean_startup_notify": false,
+   "boolean_terminal": false,
+   "categories": null,
+   "commandline": "true",
+   "description": null,
+   "display_name": "Hidden App",
+   "exec": "true",
+   "executable": "true",
+   "filename": "<data-home>/applications/hiddenapp.desktop",
+   "generic_name": null,
+   "id": "hiddenapp.desktop",
+   "keywords": [],
+   "list_actions": [],
+   "nodisplay": true,
+   "show_in": true,
+   "startup_wm_class": null,
+   "string_icon": "dialog-error",
+   "string_path": null
+  },
+  "noiconapp.desktop": {
+   "action_names": [],
+   "actions": {},
+   "boolean_dbus": false,
+   "boolean_single_main_window": false,
+   "boolean_startup_notify": false,
+   "boolean_terminal": false,
+   "categories": null,
+   "commandline": "true",
+   "description": null,
+   "display_name": "No Icon App",
+   "exec": "true",
+   "executable": "true",
+   "filename": "<data-home>/applications/noiconapp.desktop",
+   "generic_name": null,
+   "id": "noiconapp.desktop",
+   "keywords": [],
+   "list_actions": [],
+   "nodisplay": false,
+   "show_in": true,
+   "startup_wm_class": null,
+   "string_icon": null,
+   "string_path": null
+  },
+  "notforus.desktop": {
+   "action_names": [],
+   "actions": {},
+   "boolean_dbus": false,
+   "boolean_single_main_window": false,
+   "boolean_startup_notify": false,
+   "boolean_terminal": false,
+   "categories": null,
+   "commandline": "true",
+   "description": null,
+   "display_name": "Not For Us",
+   "exec": "true",
+   "executable": "true",
+   "filename": "<data-home>/applications/notforus.desktop",
+   "generic_name": null,
+   "id": "notforus.desktop",
+   "keywords": [],
+   "list_actions": [],
+   "nodisplay": false,
+   "show_in": false,
+   "startup_wm_class": null,
+   "string_icon": "dialog-error",
+   "string_path": null
+  },
+  "notifyapp.desktop": {
+   "action_names": [],
+   "actions": {},
+   "boolean_dbus": false,
+   "boolean_single_main_window": false,
+   "boolean_startup_notify": true,
+   "boolean_terminal": false,
+   "categories": null,
+   "commandline": "true",
+   "description": null,
+   "display_name": "Notify App",
+   "exec": "true",
+   "executable": "true",
+   "filename": "<data-home>/applications/notifyapp.desktop",
+   "generic_name": null,
+   "id": "notifyapp.desktop",
+   "keywords": [],
+   "list_actions": [],
+   "nodisplay": false,
+   "show_in": true,
+   "startup_wm_class": null,
+   "string_icon": "dialog-information",
+   "string_path": null
+  },
+  "pathapp.desktop": {
+   "action_names": [],
+   "actions": {},
+   "boolean_dbus": false,
+   "boolean_single_main_window": false,
+   "boolean_startup_notify": false,
+   "boolean_terminal": false,
+   "categories": null,
+   "commandline": "true",
+   "description": null,
+   "display_name": "Path App",
+   "exec": "true",
+   "executable": "true",
+   "filename": "<data-home>/applications/pathapp.desktop",
+   "generic_name": null,
+   "id": "pathapp.desktop",
+   "keywords": [],
+   "list_actions": [],
+   "nodisplay": false,
+   "show_in": true,
+   "startup_wm_class": null,
+   "string_icon": "dialog-information",
+   "string_path": "/tmp"
+  },
+  "plainapp.desktop": {
+   "action_names": [],
+   "actions": {},
+   "boolean_dbus": false,
+   "boolean_single_main_window": false,
+   "boolean_startup_notify": false,
+   "boolean_terminal": false,
+   "categories": null,
+   "commandline": "true --flag %U",
+   "description": "Does plain things",
+   "display_name": "Plain App",
+   "exec": "true --flag",
+   "executable": "true",
+   "filename": "<data-home>/applications/plainapp.desktop",
+   "generic_name": null,
+   "id": "plainapp.desktop",
+   "keywords": [
+    "plain",
+    "simple",
+    "utility"
+   ],
+   "list_actions": [],
+   "nodisplay": false,
+   "show_in": true,
+   "startup_wm_class": null,
+   "string_icon": "plain-icon",
+   "string_path": null
+  },
+  "quotedapp.desktop": {
+   "action_names": [],
+   "actions": {},
+   "boolean_dbus": false,
+   "boolean_single_main_window": false,
+   "boolean_startup_notify": false,
+   "boolean_terminal": false,
+   "categories": null,
+   "commandline": "sh -c 'echo two words' --title \"#not-a-comment\" %k",
+   "description": null,
+   "display_name": "Quoted App",
+   "exec": "sh -c 'echo two words' --title \"#not-a-comment\" <data-home>/applications/quotedapp.desktop",
+   "executable": "sh",
+   "filename": "<data-home>/applications/quotedapp.desktop",
+   "generic_name": null,
+   "id": "quotedapp.desktop",
+   "keywords": [],
+   "list_actions": [],
+   "nodisplay": false,
+   "show_in": true,
+   "startup_wm_class": null,
+   "string_icon": "dialog-information",
+   "string_path": null
+  },
+  "termapp.desktop": {
+   "action_names": [],
+   "actions": {},
+   "boolean_dbus": false,
+   "boolean_single_main_window": false,
+   "boolean_startup_notify": false,
+   "boolean_terminal": true,
+   "categories": null,
+   "commandline": "true --flag %F",
+   "description": null,
+   "display_name": "Term App",
+   "exec": "true --flag",
+   "executable": "true",
+   "filename": "<data-home>/applications/termapp.desktop",
+   "generic_name": null,
+   "id": "termapp.desktop",
+   "keywords": [],
+   "list_actions": [],
+   "nodisplay": false,
+   "show_in": true,
+   "startup_wm_class": null,
+   "string_icon": "utilities-terminal",
+   "string_path": null
+  },
+  "termdupe.desktop": {
+   "action_names": [],
+   "actions": {},
+   "boolean_dbus": false,
+   "boolean_single_main_window": false,
+   "boolean_startup_notify": false,
+   "boolean_terminal": false,
+   "categories": "System;TerminalEmulator;",
+   "commandline": "true --window",
+   "description": null,
+   "display_name": "aTermDupe",
+   "exec": "true --window",
+   "executable": "true",
+   "filename": "<data-home>/applications/termdupe.desktop",
+   "generic_name": null,
+   "id": "termdupe.desktop",
+   "keywords": [],
+   "list_actions": [],
+   "nodisplay": false,
+   "show_in": true,
+   "startup_wm_class": null,
+   "string_icon": "utilities-terminal",
+   "string_path": null
+  },
+  "termempty.desktop": {
+   "action_names": [],
+   "actions": {},
+   "boolean_dbus": false,
+   "boolean_single_main_window": false,
+   "boolean_startup_notify": false,
+   "boolean_terminal": false,
+   "categories": "System;TerminalEmulator;",
+   "commandline": "sh",
+   "description": null,
+   "display_name": "TermEmptyArg",
+   "exec": "sh",
+   "executable": "sh",
+   "filename": "<data-home>/applications/termempty.desktop",
+   "generic_name": null,
+   "id": "termempty.desktop",
+   "keywords": [],
+   "list_actions": [],
+   "nodisplay": false,
+   "show_in": true,
+   "startup_wm_class": null,
+   "string_icon": "utilities-terminal",
+   "string_path": null
+  },
+  "termhidden.desktop": {
+   "action_names": [],
+   "actions": {},
+   "boolean_dbus": false,
+   "boolean_single_main_window": false,
+   "boolean_startup_notify": false,
+   "boolean_terminal": false,
+   "categories": "System;TerminalEmulator;",
+   "commandline": "true --preferences",
+   "description": null,
+   "display_name": "TermHidden",
+   "exec": "true --preferences",
+   "executable": "true",
+   "filename": "<data-home>/applications/termhidden.desktop",
+   "generic_name": null,
+   "id": "termhidden.desktop",
+   "keywords": [],
+   "list_actions": [],
+   "nodisplay": true,
+   "show_in": true,
+   "startup_wm_class": null,
+   "string_icon": "utilities-terminal",
+   "string_path": null
+  },
+  "termknown.desktop": {
+   "action_names": [],
+   "actions": {},
+   "boolean_dbus": false,
+   "boolean_single_main_window": false,
+   "boolean_startup_notify": false,
+   "boolean_terminal": false,
+   "categories": "System;TerminalEmulator;",
+   "commandline": "false",
+   "description": null,
+   "display_name": "TermKnownArg",
+   "exec": "false",
+   "executable": "false",
+   "filename": "<data-home>/applications/termknown.desktop",
+   "generic_name": null,
+   "id": "termknown.desktop",
+   "keywords": [],
+   "list_actions": [],
+   "nodisplay": false,
+   "show_in": true,
+   "startup_wm_class": null,
+   "string_icon": "utilities-terminal",
+   "string_path": null
+  },
+  "termunknown.desktop": {
+   "action_names": [],
+   "actions": {},
+   "boolean_dbus": false,
+   "boolean_single_main_window": false,
+   "boolean_startup_notify": false,
+   "boolean_terminal": false,
+   "categories": "System;TerminalEmulator;",
+   "commandline": "env",
+   "description": null,
+   "display_name": "TermUnknown",
+   "exec": "env",
+   "executable": "env",
+   "filename": "<data-home>/applications/termunknown.desktop",
+   "generic_name": null,
+   "id": "termunknown.desktop",
+   "keywords": [],
+   "list_actions": [],
+   "nodisplay": false,
+   "show_in": true,
+   "startup_wm_class": null,
+   "string_icon": "utilities-terminal",
+   "string_path": null
+  },
+  "termwitharg.desktop": {
+   "action_names": [],
+   "actions": {},
+   "boolean_dbus": false,
+   "boolean_single_main_window": false,
+   "boolean_startup_notify": false,
+   "boolean_terminal": false,
+   "categories": "System;TerminalEmulator;",
+   "commandline": "true --window",
+   "description": null,
+   "display_name": "TermWithArg",
+   "exec": "true --window",
+   "executable": "true",
+   "filename": "<data-home>/applications/termwitharg.desktop",
+   "generic_name": null,
+   "id": "termwitharg.desktop",
+   "keywords": [],
+   "list_actions": [],
+   "nodisplay": false,
+   "show_in": true,
+   "startup_wm_class": null,
+   "string_icon": "utilities-terminal",
+   "string_path": null
+  },
+  "tryexecapp.desktop": {
+   "action_names": [],
+   "actions": {},
+   "boolean_dbus": false,
+   "boolean_single_main_window": false,
+   "boolean_startup_notify": false,
+   "boolean_terminal": false,
+   "categories": null,
+   "commandline": "true --run %f",
+   "description": null,
+   "display_name": "TryExec App",
+   "exec": "true --run",
+   "executable": "true",
+   "filename": "<data-home>/applications/tryexecapp.desktop",
+   "generic_name": null,
+   "id": "tryexecapp.desktop",
+   "keywords": [],
+   "list_actions": [],
+   "nodisplay": false,
+   "show_in": true,
+   "startup_wm_class": null,
+   "string_icon": "dialog-information",
+   "string_path": null
+  },
+  "wmclassapp.desktop": {
+   "action_names": [],
+   "actions": {},
+   "boolean_dbus": false,
+   "boolean_single_main_window": true,
+   "boolean_startup_notify": false,
+   "boolean_terminal": false,
+   "categories": null,
+   "commandline": "true",
+   "description": null,
+   "display_name": "WM Class App",
+   "exec": "true",
+   "executable": "true",
+   "filename": "<data-home>/applications/wmclassapp.desktop",
+   "generic_name": null,
+   "id": "wmclassapp.desktop",
+   "keywords": [],
+   "list_actions": [],
+   "nodisplay": false,
+   "show_in": true,
+   "startup_wm_class": "WmBinary",
+   "string_icon": "dialog-information",
+   "string_path": null
+  }
+ },
+ "data_home": "<data-home>",
+ "entries": {
+  "actionapp.desktop": "[Desktop Entry]\nName=Action App\nExec=true\nIcon=dialog-information\nType=Application\nActions=window;private;unnamed;\n\n[Desktop Action window]\nName=Open a window\nExec=true --wave\n\n[Desktop Action private]\nName=Private mode\nExec=true --private %U\n\n[Desktop Action unnamed]\nExec=true --unnamed\n",
+  "dbusapp.desktop": "[Desktop Entry]\nName=DBus App\nIcon=dialog-information\nType=Application\nDBusActivatable=true\n",
+  "forus.desktop": "[Desktop Entry]\nName=For Us\nExec=true\nIcon=dialog-error\nType=Application\nOnlyShowIn=GNOME;\n",
+  "genericapp.desktop": "[Desktop Entry]\nName=Generic App\nGenericName=Generic description\nExec=true\nIcon=dialog-question\nType=Application\n",
+  "hiddenapp.desktop": "[Desktop Entry]\nName=Hidden App\nExec=true\nIcon=dialog-error\nType=Application\nNoDisplay=true\n",
+  "noiconapp.desktop": "[Desktop Entry]\nName=No Icon App\nExec=true\nType=Application\n",
+  "notforus.desktop": "[Desktop Entry]\nName=Not For Us\nExec=true\nIcon=dialog-error\nType=Application\nOnlyShowIn=KDE;\n",
+  "notifyapp.desktop": "[Desktop Entry]\nName=Notify App\nExec=true\nIcon=dialog-information\nType=Application\nStartupNotify=true\n",
+  "pathapp.desktop": "[Desktop Entry]\nName=Path App\nExec=true\nIcon=dialog-information\nType=Application\nPath=/tmp\n",
+  "plainapp.desktop": "[Desktop Entry]\nName=Plain App\nComment=Does plain things\nExec=true --flag %U\nIcon=plain-icon\nType=Application\nKeywords=plain;simple;utility;\n",
+  "quotedapp.desktop": "[Desktop Entry]\nName=Quoted App\nExec=sh -c 'echo two words' --title \"#not-a-comment\" %k\nIcon=dialog-information\nType=Application\n",
+  "termapp.desktop": "[Desktop Entry]\nName=Term App\nExec=true --flag %F\nIcon=utilities-terminal\nType=Application\nTerminal=true\n",
+  "termdupe.desktop": "[Desktop Entry]\nName=aTermDupe\nExec=true --window\nIcon=utilities-terminal\nType=Application\nCategories=System;TerminalEmulator;\nX-TerminalArgExec=--\n",
+  "termempty.desktop": "[Desktop Entry]\nName=TermEmptyArg\nExec=sh\nIcon=utilities-terminal\nType=Application\nCategories=System;TerminalEmulator;\nX-TerminalArgExec=\n",
+  "termhidden.desktop": "[Desktop Entry]\nName=TermHidden\nExec=true --preferences\nIcon=utilities-terminal\nType=Application\nCategories=System;TerminalEmulator;\nNoDisplay=true\n",
+  "termknown.desktop": "[Desktop Entry]\nName=TermKnownArg\nExec=false\nIcon=utilities-terminal\nType=Application\nCategories=System;TerminalEmulator;\n",
+  "termunknown.desktop": "[Desktop Entry]\nName=TermUnknown\nExec=env\nIcon=utilities-terminal\nType=Application\nCategories=System;TerminalEmulator;\n",
+  "termwitharg.desktop": "[Desktop Entry]\nName=TermWithArg\nExec=true --window\nIcon=utilities-terminal\nType=Application\nCategories=System;TerminalEmulator;\nX-TerminalArgExec=--\n",
+  "tryexecapp.desktop": "[Desktop Entry]\nName=TryExec App\nExec=true --run %f\nTryExec=false\nIcon=dialog-information\nType=Application\n",
+  "wmclassapp.desktop": "[Desktop Entry]\nName=WM Class App\nExec=true\nIcon=dialog-information\nType=Application\nStartupWMClass=WmBinary\nSingleMainWindow=true\n"
+ },
+ "notifications": {
+  "": {
+   "argv": null,
+   "emitted": [
+    [
+     "app:show_notification",
+     [
+      "terminal_command_unavailable",
+      "Terminal not found",
+      "Could not run the terminal command \"\", so the default terminal was used. Click here to change it in the preferences.",
+      "app.show-preferences"
+     ]
+    ]
+   ]
+  },
+  "false --": {
+   "argv": [
+    "false",
+    "--"
+   ],
+   "emitted": []
+  },
+  "true -e": {
+   "argv": [
+    "true",
+    "-e"
+   ],
+   "emitted": []
+  },
+  "ulauncher-test-missing-terminal -e": {
+   "argv": null,
+   "emitted": [
+    [
+     "app:show_notification",
+     [
+      "terminal_command_unavailable",
+      "Terminal not found",
+      "Could not run the terminal command \"ulauncher-test-missing-terminal -e\", so the default terminal was used. Click here to change it in the preferences.",
+      "app.show-preferences"
+     ]
+    ]
+   ]
+  },
+  "unclosed 'quote": {
+   "argv": null,
+   "emitted": [
+    [
+     "app:show_notification",
+     [
+      "terminal_command_unavailable",
+      "Terminal not found",
+      "Could not run the terminal command \"unclosed 'quote\", so the default terminal was used. Click here to change it in the preferences.",
+      "app.show-preferences"
+     ]
+    ]
+   ]
+  }
+ },
+ "rankings": {
+  "actionapp.desktop": 1.5,
+  "gone.desktop": 9.0,
+  "noiconapp.desktop": 0.5,
+  "plainapp.desktop": 3.0
+ },
+ "search_queries": [
+  "plain",
+  "app",
+  "true",
+  "simple",
+  "does",
+  "nothing",
+  "plainapp"
+ ],
+ "settings": {
+  "disable_desktop_filters": false,
+  "enable_application_mode": true,
+  "terminal_command": ""
+ },
+ "shlex": {
+  "": [],
+  "\"\"": [
+   ""
+  ],
+  "''": [
+   ""
+  ],
+  "a # b": [
+   "a",
+   "#",
+   "b"
+  ],
+  "a\\ b": [
+   "a b"
+  ],
+  "bad-binary 'unterminated": "ValueError:No closing quotation",
+  "foo\\": "ValueError:No escaped character",
+  "plain-binary --flag": [
+   "plain-binary",
+   "--flag"
+  ],
+  "sh -c 'echo two words' --title \"#not-a-comment\"": [
+   "sh",
+   "-c",
+   "echo two words",
+   "--title",
+   "#not-a-comment"
+  ],
+  "true %U": [
+   "true",
+   "%U"
+  ],
+  "true -e": [
+   "true",
+   "-e"
+  ],
+  "unclosed 'quote": "ValueError:No closing quotation"
+ },
+ "spawn_plan": {
+  "raise=False|terminal=": {
+   "actionapp.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "true"
+    ],
+    "raise_app_id": null,
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "actionapp.desktop|private": {
+    "branch": "spawn",
+    "cmd": [
+     "true",
+     "--private"
+    ],
+    "raise_app_id": null,
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "actionapp.desktop|unnamed": {
+    "branch": "spawn",
+    "cmd": [
+     "true",
+     "--unnamed"
+    ],
+    "raise_app_id": null,
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "actionapp.desktop|window": {
+    "branch": "spawn",
+    "cmd": [
+     "true",
+     "--wave"
+    ],
+    "raise_app_id": null,
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "dbusapp.desktop|": {
+    "branch": "gapplication",
+    "cmd": [
+     "gapplication",
+     "launch",
+     "dbusapp"
+    ],
+    "raise_app_id": null,
+    "startup_notify": false,
+    "working_dir": null
+   },
+   "forus.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "true"
+    ],
+    "raise_app_id": null,
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "genericapp.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "true"
+    ],
+    "raise_app_id": null,
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "hiddenapp.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "true"
+    ],
+    "raise_app_id": null,
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "noiconapp.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "true"
+    ],
+    "raise_app_id": null,
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "notforus.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "true"
+    ],
+    "raise_app_id": null,
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "notifyapp.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "true"
+    ],
+    "raise_app_id": null,
+    "startup_notify": true,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "pathapp.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "true"
+    ],
+    "raise_app_id": null,
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": "/tmp"
+   },
+   "plainapp.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "true",
+     "--flag"
+    ],
+    "raise_app_id": null,
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "quotedapp.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "sh",
+     "-c",
+     "echo two words",
+     "--title",
+     "#not-a-comment",
+     "<data-home>/applications/quotedapp.desktop"
+    ],
+    "raise_app_id": null,
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "termapp.desktop|": {
+    "branch": "gtk-launch",
+    "cmd": [
+     "gtk-launch",
+     "termapp"
+    ],
+    "raise_app_id": null,
+    "startup_notify": false,
+    "working_dir": null
+   },
+   "termdupe.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "true",
+     "--window"
+    ],
+    "raise_app_id": null,
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "termempty.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "sh"
+    ],
+    "raise_app_id": null,
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "termhidden.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "true",
+     "--preferences"
+    ],
+    "raise_app_id": null,
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "termknown.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "false"
+    ],
+    "raise_app_id": null,
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "termunknown.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "env"
+    ],
+    "raise_app_id": null,
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "termwitharg.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "true",
+     "--window"
+    ],
+    "raise_app_id": null,
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "tryexecapp.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "true",
+     "--run"
+    ],
+    "raise_app_id": null,
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "wmclassapp.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "true"
+    ],
+    "raise_app_id": "wmbinary",
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   }
+  },
+  "raise=False|terminal=false --": {
+   "actionapp.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "true"
+    ],
+    "raise_app_id": null,
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "actionapp.desktop|private": {
+    "branch": "spawn",
+    "cmd": [
+     "true",
+     "--private"
+    ],
+    "raise_app_id": null,
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "actionapp.desktop|unnamed": {
+    "branch": "spawn",
+    "cmd": [
+     "true",
+     "--unnamed"
+    ],
+    "raise_app_id": null,
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "actionapp.desktop|window": {
+    "branch": "spawn",
+    "cmd": [
+     "true",
+     "--wave"
+    ],
+    "raise_app_id": null,
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "dbusapp.desktop|": {
+    "branch": "gapplication",
+    "cmd": [
+     "gapplication",
+     "launch",
+     "dbusapp"
+    ],
+    "raise_app_id": null,
+    "startup_notify": false,
+    "working_dir": null
+   },
+   "forus.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "true"
+    ],
+    "raise_app_id": null,
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "genericapp.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "true"
+    ],
+    "raise_app_id": null,
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "hiddenapp.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "true"
+    ],
+    "raise_app_id": null,
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "noiconapp.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "true"
+    ],
+    "raise_app_id": null,
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "notforus.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "true"
+    ],
+    "raise_app_id": null,
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "notifyapp.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "true"
+    ],
+    "raise_app_id": null,
+    "startup_notify": true,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "pathapp.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "true"
+    ],
+    "raise_app_id": null,
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": "/tmp"
+   },
+   "plainapp.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "true",
+     "--flag"
+    ],
+    "raise_app_id": null,
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "quotedapp.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "sh",
+     "-c",
+     "echo two words",
+     "--title",
+     "#not-a-comment",
+     "<data-home>/applications/quotedapp.desktop"
+    ],
+    "raise_app_id": null,
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "termapp.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "false",
+     "--",
+     "true",
+     "--flag"
+    ],
+    "raise_app_id": null,
+    "startup_notify": false,
+    "terminal_argv": [
+     "false",
+     "--"
+    ],
+    "working_dir": null
+   },
+   "termdupe.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "true",
+     "--window"
+    ],
+    "raise_app_id": null,
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "termempty.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "sh"
+    ],
+    "raise_app_id": null,
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "termhidden.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "true",
+     "--preferences"
+    ],
+    "raise_app_id": null,
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "termknown.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "false"
+    ],
+    "raise_app_id": null,
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "termunknown.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "env"
+    ],
+    "raise_app_id": null,
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "termwitharg.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "true",
+     "--window"
+    ],
+    "raise_app_id": null,
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "tryexecapp.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "true",
+     "--run"
+    ],
+    "raise_app_id": null,
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "wmclassapp.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "true"
+    ],
+    "raise_app_id": "wmbinary",
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   }
+  },
+  "raise=False|terminal=true -e": {
+   "actionapp.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "true"
+    ],
+    "raise_app_id": null,
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "actionapp.desktop|private": {
+    "branch": "spawn",
+    "cmd": [
+     "true",
+     "--private"
+    ],
+    "raise_app_id": null,
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "actionapp.desktop|unnamed": {
+    "branch": "spawn",
+    "cmd": [
+     "true",
+     "--unnamed"
+    ],
+    "raise_app_id": null,
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "actionapp.desktop|window": {
+    "branch": "spawn",
+    "cmd": [
+     "true",
+     "--wave"
+    ],
+    "raise_app_id": null,
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "dbusapp.desktop|": {
+    "branch": "gapplication",
+    "cmd": [
+     "gapplication",
+     "launch",
+     "dbusapp"
+    ],
+    "raise_app_id": null,
+    "startup_notify": false,
+    "working_dir": null
+   },
+   "forus.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "true"
+    ],
+    "raise_app_id": null,
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "genericapp.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "true"
+    ],
+    "raise_app_id": null,
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "hiddenapp.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "true"
+    ],
+    "raise_app_id": null,
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "noiconapp.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "true"
+    ],
+    "raise_app_id": null,
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "notforus.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "true"
+    ],
+    "raise_app_id": null,
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "notifyapp.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "true"
+    ],
+    "raise_app_id": null,
+    "startup_notify": true,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "pathapp.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "true"
+    ],
+    "raise_app_id": null,
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": "/tmp"
+   },
+   "plainapp.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "true",
+     "--flag"
+    ],
+    "raise_app_id": null,
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "quotedapp.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "sh",
+     "-c",
+     "echo two words",
+     "--title",
+     "#not-a-comment",
+     "<data-home>/applications/quotedapp.desktop"
+    ],
+    "raise_app_id": null,
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "termapp.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "true",
+     "-e",
+     "true",
+     "--flag"
+    ],
+    "raise_app_id": null,
+    "startup_notify": false,
+    "terminal_argv": [
+     "true",
+     "-e"
+    ],
+    "working_dir": null
+   },
+   "termdupe.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "true",
+     "--window"
+    ],
+    "raise_app_id": null,
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "termempty.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "sh"
+    ],
+    "raise_app_id": null,
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "termhidden.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "true",
+     "--preferences"
+    ],
+    "raise_app_id": null,
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "termknown.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "false"
+    ],
+    "raise_app_id": null,
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "termunknown.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "env"
+    ],
+    "raise_app_id": null,
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "termwitharg.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "true",
+     "--window"
+    ],
+    "raise_app_id": null,
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "tryexecapp.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "true",
+     "--run"
+    ],
+    "raise_app_id": null,
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "wmclassapp.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "true"
+    ],
+    "raise_app_id": "wmbinary",
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   }
+  },
+  "raise=False|terminal=ulauncher-test-missing-terminal -e": {
+   "actionapp.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "true"
+    ],
+    "raise_app_id": null,
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "actionapp.desktop|private": {
+    "branch": "spawn",
+    "cmd": [
+     "true",
+     "--private"
+    ],
+    "raise_app_id": null,
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "actionapp.desktop|unnamed": {
+    "branch": "spawn",
+    "cmd": [
+     "true",
+     "--unnamed"
+    ],
+    "raise_app_id": null,
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "actionapp.desktop|window": {
+    "branch": "spawn",
+    "cmd": [
+     "true",
+     "--wave"
+    ],
+    "raise_app_id": null,
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "dbusapp.desktop|": {
+    "branch": "gapplication",
+    "cmd": [
+     "gapplication",
+     "launch",
+     "dbusapp"
+    ],
+    "raise_app_id": null,
+    "startup_notify": false,
+    "working_dir": null
+   },
+   "forus.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "true"
+    ],
+    "raise_app_id": null,
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "genericapp.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "true"
+    ],
+    "raise_app_id": null,
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "hiddenapp.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "true"
+    ],
+    "raise_app_id": null,
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "noiconapp.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "true"
+    ],
+    "raise_app_id": null,
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "notforus.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "true"
+    ],
+    "raise_app_id": null,
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "notifyapp.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "true"
+    ],
+    "raise_app_id": null,
+    "startup_notify": true,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "pathapp.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "true"
+    ],
+    "raise_app_id": null,
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": "/tmp"
+   },
+   "plainapp.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "true",
+     "--flag"
+    ],
+    "raise_app_id": null,
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "quotedapp.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "sh",
+     "-c",
+     "echo two words",
+     "--title",
+     "#not-a-comment",
+     "<data-home>/applications/quotedapp.desktop"
+    ],
+    "raise_app_id": null,
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "termapp.desktop|": {
+    "branch": "gtk-launch",
+    "cmd": [
+     "gtk-launch",
+     "termapp"
+    ],
+    "raise_app_id": null,
+    "startup_notify": false,
+    "working_dir": null
+   },
+   "termdupe.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "true",
+     "--window"
+    ],
+    "raise_app_id": null,
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "termempty.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "sh"
+    ],
+    "raise_app_id": null,
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "termhidden.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "true",
+     "--preferences"
+    ],
+    "raise_app_id": null,
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "termknown.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "false"
+    ],
+    "raise_app_id": null,
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "termunknown.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "env"
+    ],
+    "raise_app_id": null,
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "termwitharg.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "true",
+     "--window"
+    ],
+    "raise_app_id": null,
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "tryexecapp.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "true",
+     "--run"
+    ],
+    "raise_app_id": null,
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "wmclassapp.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "true"
+    ],
+    "raise_app_id": "wmbinary",
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   }
+  },
+  "raise=False|terminal=unclosed 'quote": {
+   "actionapp.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "true"
+    ],
+    "raise_app_id": null,
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "actionapp.desktop|private": {
+    "branch": "spawn",
+    "cmd": [
+     "true",
+     "--private"
+    ],
+    "raise_app_id": null,
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "actionapp.desktop|unnamed": {
+    "branch": "spawn",
+    "cmd": [
+     "true",
+     "--unnamed"
+    ],
+    "raise_app_id": null,
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "actionapp.desktop|window": {
+    "branch": "spawn",
+    "cmd": [
+     "true",
+     "--wave"
+    ],
+    "raise_app_id": null,
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "dbusapp.desktop|": {
+    "branch": "gapplication",
+    "cmd": [
+     "gapplication",
+     "launch",
+     "dbusapp"
+    ],
+    "raise_app_id": null,
+    "startup_notify": false,
+    "working_dir": null
+   },
+   "forus.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "true"
+    ],
+    "raise_app_id": null,
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "genericapp.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "true"
+    ],
+    "raise_app_id": null,
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "hiddenapp.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "true"
+    ],
+    "raise_app_id": null,
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "noiconapp.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "true"
+    ],
+    "raise_app_id": null,
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "notforus.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "true"
+    ],
+    "raise_app_id": null,
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "notifyapp.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "true"
+    ],
+    "raise_app_id": null,
+    "startup_notify": true,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "pathapp.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "true"
+    ],
+    "raise_app_id": null,
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": "/tmp"
+   },
+   "plainapp.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "true",
+     "--flag"
+    ],
+    "raise_app_id": null,
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "quotedapp.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "sh",
+     "-c",
+     "echo two words",
+     "--title",
+     "#not-a-comment",
+     "<data-home>/applications/quotedapp.desktop"
+    ],
+    "raise_app_id": null,
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "termapp.desktop|": {
+    "branch": "gtk-launch",
+    "cmd": [
+     "gtk-launch",
+     "termapp"
+    ],
+    "raise_app_id": null,
+    "startup_notify": false,
+    "working_dir": null
+   },
+   "termdupe.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "true",
+     "--window"
+    ],
+    "raise_app_id": null,
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "termempty.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "sh"
+    ],
+    "raise_app_id": null,
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "termhidden.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "true",
+     "--preferences"
+    ],
+    "raise_app_id": null,
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "termknown.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "false"
+    ],
+    "raise_app_id": null,
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "termunknown.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "env"
+    ],
+    "raise_app_id": null,
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "termwitharg.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "true",
+     "--window"
+    ],
+    "raise_app_id": null,
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "tryexecapp.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "true",
+     "--run"
+    ],
+    "raise_app_id": null,
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "wmclassapp.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "true"
+    ],
+    "raise_app_id": "wmbinary",
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   }
+  },
+  "raise=True|terminal=": {
+   "actionapp.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "true"
+    ],
+    "raise_app_id": "true",
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "actionapp.desktop|private": {
+    "branch": "spawn",
+    "cmd": [
+     "true",
+     "--private"
+    ],
+    "raise_app_id": null,
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "actionapp.desktop|unnamed": {
+    "branch": "spawn",
+    "cmd": [
+     "true",
+     "--unnamed"
+    ],
+    "raise_app_id": null,
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "actionapp.desktop|window": {
+    "branch": "spawn",
+    "cmd": [
+     "true",
+     "--wave"
+    ],
+    "raise_app_id": null,
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "dbusapp.desktop|": {
+    "branch": "gapplication",
+    "cmd": [
+     "gapplication",
+     "launch",
+     "dbusapp"
+    ],
+    "raise_app_id": "dbusapp",
+    "startup_notify": false,
+    "working_dir": null
+   },
+   "forus.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "true"
+    ],
+    "raise_app_id": "true",
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "genericapp.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "true"
+    ],
+    "raise_app_id": "true",
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "hiddenapp.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "true"
+    ],
+    "raise_app_id": "true",
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "noiconapp.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "true"
+    ],
+    "raise_app_id": "true",
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "notforus.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "true"
+    ],
+    "raise_app_id": "true",
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "notifyapp.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "true"
+    ],
+    "raise_app_id": "true",
+    "startup_notify": true,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "pathapp.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "true"
+    ],
+    "raise_app_id": "true",
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": "/tmp"
+   },
+   "plainapp.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "true",
+     "--flag"
+    ],
+    "raise_app_id": "true --flag",
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "quotedapp.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "sh",
+     "-c",
+     "echo two words",
+     "--title",
+     "#not-a-comment",
+     "<data-home>/applications/quotedapp.desktop"
+    ],
+    "raise_app_id": "quotedapp.desktop",
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "termapp.desktop|": {
+    "branch": "gtk-launch",
+    "cmd": [
+     "gtk-launch",
+     "termapp"
+    ],
+    "raise_app_id": "true --flag",
+    "startup_notify": false,
+    "working_dir": null
+   },
+   "termdupe.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "true",
+     "--window"
+    ],
+    "raise_app_id": "true --window",
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "termempty.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "sh"
+    ],
+    "raise_app_id": "sh",
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "termhidden.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "true",
+     "--preferences"
+    ],
+    "raise_app_id": "true --preferences",
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "termknown.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "false"
+    ],
+    "raise_app_id": "false",
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "termunknown.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "env"
+    ],
+    "raise_app_id": "env",
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "termwitharg.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "true",
+     "--window"
+    ],
+    "raise_app_id": "true --window",
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "tryexecapp.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "true",
+     "--run"
+    ],
+    "raise_app_id": "true --run",
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "wmclassapp.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "true"
+    ],
+    "raise_app_id": "wmbinary",
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   }
+  },
+  "raise=True|terminal=false --": {
+   "actionapp.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "true"
+    ],
+    "raise_app_id": "true",
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "actionapp.desktop|private": {
+    "branch": "spawn",
+    "cmd": [
+     "true",
+     "--private"
+    ],
+    "raise_app_id": null,
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "actionapp.desktop|unnamed": {
+    "branch": "spawn",
+    "cmd": [
+     "true",
+     "--unnamed"
+    ],
+    "raise_app_id": null,
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "actionapp.desktop|window": {
+    "branch": "spawn",
+    "cmd": [
+     "true",
+     "--wave"
+    ],
+    "raise_app_id": null,
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "dbusapp.desktop|": {
+    "branch": "gapplication",
+    "cmd": [
+     "gapplication",
+     "launch",
+     "dbusapp"
+    ],
+    "raise_app_id": "dbusapp",
+    "startup_notify": false,
+    "working_dir": null
+   },
+   "forus.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "true"
+    ],
+    "raise_app_id": "true",
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "genericapp.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "true"
+    ],
+    "raise_app_id": "true",
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "hiddenapp.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "true"
+    ],
+    "raise_app_id": "true",
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "noiconapp.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "true"
+    ],
+    "raise_app_id": "true",
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "notforus.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "true"
+    ],
+    "raise_app_id": "true",
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "notifyapp.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "true"
+    ],
+    "raise_app_id": "true",
+    "startup_notify": true,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "pathapp.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "true"
+    ],
+    "raise_app_id": "true",
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": "/tmp"
+   },
+   "plainapp.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "true",
+     "--flag"
+    ],
+    "raise_app_id": "true --flag",
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "quotedapp.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "sh",
+     "-c",
+     "echo two words",
+     "--title",
+     "#not-a-comment",
+     "<data-home>/applications/quotedapp.desktop"
+    ],
+    "raise_app_id": "quotedapp.desktop",
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "termapp.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "false",
+     "--",
+     "true",
+     "--flag"
+    ],
+    "raise_app_id": "true --flag",
+    "startup_notify": false,
+    "terminal_argv": [
+     "false",
+     "--"
+    ],
+    "working_dir": null
+   },
+   "termdupe.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "true",
+     "--window"
+    ],
+    "raise_app_id": "true --window",
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "termempty.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "sh"
+    ],
+    "raise_app_id": "sh",
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "termhidden.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "true",
+     "--preferences"
+    ],
+    "raise_app_id": "true --preferences",
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "termknown.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "false"
+    ],
+    "raise_app_id": "false",
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "termunknown.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "env"
+    ],
+    "raise_app_id": "env",
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "termwitharg.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "true",
+     "--window"
+    ],
+    "raise_app_id": "true --window",
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "tryexecapp.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "true",
+     "--run"
+    ],
+    "raise_app_id": "true --run",
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "wmclassapp.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "true"
+    ],
+    "raise_app_id": "wmbinary",
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   }
+  },
+  "raise=True|terminal=true -e": {
+   "actionapp.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "true"
+    ],
+    "raise_app_id": "true",
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "actionapp.desktop|private": {
+    "branch": "spawn",
+    "cmd": [
+     "true",
+     "--private"
+    ],
+    "raise_app_id": null,
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "actionapp.desktop|unnamed": {
+    "branch": "spawn",
+    "cmd": [
+     "true",
+     "--unnamed"
+    ],
+    "raise_app_id": null,
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "actionapp.desktop|window": {
+    "branch": "spawn",
+    "cmd": [
+     "true",
+     "--wave"
+    ],
+    "raise_app_id": null,
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "dbusapp.desktop|": {
+    "branch": "gapplication",
+    "cmd": [
+     "gapplication",
+     "launch",
+     "dbusapp"
+    ],
+    "raise_app_id": "dbusapp",
+    "startup_notify": false,
+    "working_dir": null
+   },
+   "forus.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "true"
+    ],
+    "raise_app_id": "true",
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "genericapp.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "true"
+    ],
+    "raise_app_id": "true",
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "hiddenapp.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "true"
+    ],
+    "raise_app_id": "true",
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "noiconapp.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "true"
+    ],
+    "raise_app_id": "true",
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "notforus.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "true"
+    ],
+    "raise_app_id": "true",
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "notifyapp.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "true"
+    ],
+    "raise_app_id": "true",
+    "startup_notify": true,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "pathapp.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "true"
+    ],
+    "raise_app_id": "true",
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": "/tmp"
+   },
+   "plainapp.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "true",
+     "--flag"
+    ],
+    "raise_app_id": "true --flag",
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "quotedapp.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "sh",
+     "-c",
+     "echo two words",
+     "--title",
+     "#not-a-comment",
+     "<data-home>/applications/quotedapp.desktop"
+    ],
+    "raise_app_id": "quotedapp.desktop",
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "termapp.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "true",
+     "-e",
+     "true",
+     "--flag"
+    ],
+    "raise_app_id": "true --flag",
+    "startup_notify": false,
+    "terminal_argv": [
+     "true",
+     "-e"
+    ],
+    "working_dir": null
+   },
+   "termdupe.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "true",
+     "--window"
+    ],
+    "raise_app_id": "true --window",
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "termempty.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "sh"
+    ],
+    "raise_app_id": "sh",
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "termhidden.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "true",
+     "--preferences"
+    ],
+    "raise_app_id": "true --preferences",
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "termknown.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "false"
+    ],
+    "raise_app_id": "false",
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "termunknown.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "env"
+    ],
+    "raise_app_id": "env",
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "termwitharg.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "true",
+     "--window"
+    ],
+    "raise_app_id": "true --window",
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "tryexecapp.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "true",
+     "--run"
+    ],
+    "raise_app_id": "true --run",
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "wmclassapp.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "true"
+    ],
+    "raise_app_id": "wmbinary",
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   }
+  },
+  "raise=True|terminal=ulauncher-test-missing-terminal -e": {
+   "actionapp.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "true"
+    ],
+    "raise_app_id": "true",
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "actionapp.desktop|private": {
+    "branch": "spawn",
+    "cmd": [
+     "true",
+     "--private"
+    ],
+    "raise_app_id": null,
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "actionapp.desktop|unnamed": {
+    "branch": "spawn",
+    "cmd": [
+     "true",
+     "--unnamed"
+    ],
+    "raise_app_id": null,
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "actionapp.desktop|window": {
+    "branch": "spawn",
+    "cmd": [
+     "true",
+     "--wave"
+    ],
+    "raise_app_id": null,
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "dbusapp.desktop|": {
+    "branch": "gapplication",
+    "cmd": [
+     "gapplication",
+     "launch",
+     "dbusapp"
+    ],
+    "raise_app_id": "dbusapp",
+    "startup_notify": false,
+    "working_dir": null
+   },
+   "forus.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "true"
+    ],
+    "raise_app_id": "true",
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "genericapp.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "true"
+    ],
+    "raise_app_id": "true",
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "hiddenapp.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "true"
+    ],
+    "raise_app_id": "true",
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "noiconapp.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "true"
+    ],
+    "raise_app_id": "true",
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "notforus.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "true"
+    ],
+    "raise_app_id": "true",
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "notifyapp.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "true"
+    ],
+    "raise_app_id": "true",
+    "startup_notify": true,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "pathapp.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "true"
+    ],
+    "raise_app_id": "true",
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": "/tmp"
+   },
+   "plainapp.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "true",
+     "--flag"
+    ],
+    "raise_app_id": "true --flag",
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "quotedapp.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "sh",
+     "-c",
+     "echo two words",
+     "--title",
+     "#not-a-comment",
+     "<data-home>/applications/quotedapp.desktop"
+    ],
+    "raise_app_id": "quotedapp.desktop",
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "termapp.desktop|": {
+    "branch": "gtk-launch",
+    "cmd": [
+     "gtk-launch",
+     "termapp"
+    ],
+    "raise_app_id": "true --flag",
+    "startup_notify": false,
+    "working_dir": null
+   },
+   "termdupe.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "true",
+     "--window"
+    ],
+    "raise_app_id": "true --window",
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "termempty.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "sh"
+    ],
+    "raise_app_id": "sh",
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "termhidden.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "true",
+     "--preferences"
+    ],
+    "raise_app_id": "true --preferences",
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "termknown.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "false"
+    ],
+    "raise_app_id": "false",
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "termunknown.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "env"
+    ],
+    "raise_app_id": "env",
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "termwitharg.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "true",
+     "--window"
+    ],
+    "raise_app_id": "true --window",
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "tryexecapp.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "true",
+     "--run"
+    ],
+    "raise_app_id": "true --run",
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "wmclassapp.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "true"
+    ],
+    "raise_app_id": "wmbinary",
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   }
+  },
+  "raise=True|terminal=unclosed 'quote": {
+   "actionapp.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "true"
+    ],
+    "raise_app_id": "true",
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "actionapp.desktop|private": {
+    "branch": "spawn",
+    "cmd": [
+     "true",
+     "--private"
+    ],
+    "raise_app_id": null,
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "actionapp.desktop|unnamed": {
+    "branch": "spawn",
+    "cmd": [
+     "true",
+     "--unnamed"
+    ],
+    "raise_app_id": null,
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "actionapp.desktop|window": {
+    "branch": "spawn",
+    "cmd": [
+     "true",
+     "--wave"
+    ],
+    "raise_app_id": null,
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "dbusapp.desktop|": {
+    "branch": "gapplication",
+    "cmd": [
+     "gapplication",
+     "launch",
+     "dbusapp"
+    ],
+    "raise_app_id": "dbusapp",
+    "startup_notify": false,
+    "working_dir": null
+   },
+   "forus.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "true"
+    ],
+    "raise_app_id": "true",
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "genericapp.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "true"
+    ],
+    "raise_app_id": "true",
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "hiddenapp.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "true"
+    ],
+    "raise_app_id": "true",
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "noiconapp.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "true"
+    ],
+    "raise_app_id": "true",
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "notforus.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "true"
+    ],
+    "raise_app_id": "true",
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "notifyapp.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "true"
+    ],
+    "raise_app_id": "true",
+    "startup_notify": true,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "pathapp.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "true"
+    ],
+    "raise_app_id": "true",
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": "/tmp"
+   },
+   "plainapp.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "true",
+     "--flag"
+    ],
+    "raise_app_id": "true --flag",
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "quotedapp.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "sh",
+     "-c",
+     "echo two words",
+     "--title",
+     "#not-a-comment",
+     "<data-home>/applications/quotedapp.desktop"
+    ],
+    "raise_app_id": "quotedapp.desktop",
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "termapp.desktop|": {
+    "branch": "gtk-launch",
+    "cmd": [
+     "gtk-launch",
+     "termapp"
+    ],
+    "raise_app_id": "true --flag",
+    "startup_notify": false,
+    "working_dir": null
+   },
+   "termdupe.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "true",
+     "--window"
+    ],
+    "raise_app_id": "true --window",
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "termempty.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "sh"
+    ],
+    "raise_app_id": "sh",
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "termhidden.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "true",
+     "--preferences"
+    ],
+    "raise_app_id": "true --preferences",
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "termknown.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "false"
+    ],
+    "raise_app_id": "false",
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "termunknown.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "env"
+    ],
+    "raise_app_id": "env",
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "termwitharg.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "true",
+     "--window"
+    ],
+    "raise_app_id": "true --window",
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "tryexecapp.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "true",
+     "--run"
+    ],
+    "raise_app_id": "true --run",
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   },
+   "wmclassapp.desktop|": {
+    "branch": "spawn",
+    "cmd": [
+     "true"
+    ],
+    "raise_app_id": "wmbinary",
+    "startup_notify": false,
+    "terminal_argv": null,
+    "working_dir": null
+   }
+  }
+ },
+ "terminal_commands": [
+  "",
+  "true -e",
+  "ulauncher-test-missing-terminal -e",
+  "unclosed 'quote",
+  "false --"
+ ],
+ "terminal_emulators": [
+  {
+   "command": "sh",
+   "executable_name": "sh",
+   "name": "TermEmptyArg"
+  },
+  {
+   "command": "true --window --",
+   "executable_name": "true",
+   "name": "TermWithArg"
+  }
+ ]
+}
